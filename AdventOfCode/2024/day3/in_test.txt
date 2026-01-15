@@ -1,0 +1,2 @@
+do()do()mul(2,4)do()don't()mul(2,4)
+mul(6,9)

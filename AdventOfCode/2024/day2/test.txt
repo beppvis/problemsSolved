@@ -1,0 +1,5532 @@
+RUNNING IN TEST MODE
+
+Start
+[1, 2, 4, 7, 9, 8]
+pair :  (9, 8)
+ORDER error
+[1, 2, 4, 7, 9]
+test out : (True, 'OKAY')
+
+Start
+[43, 44, 47, 49, 49]
+pair :  (49, 49)
+ORDER error
+[43, 44, 47, 49]
+test out : (True, 'OKAY')
+
+Start
+[6, 7, 9, 11, 13, 14, 18]
+(14, 18)
+GAP error
+[6, 7, 9, 11, 13, 14]
+
+Start
+[34, 35, 38, 39, 42, 48]
+(42, 48)
+GAP error
+[34, 35, 38, 39, 42]
+
+Start
+[73, 76, 79, 80, 82, 85, 83, 86]
+pair :  (85, 83)
+ORDER error
+[73, 76, 79, 80, 82, 85, 86]
+test out : (True, 'OKAY')
+
+Start
+[64, 67, 69, 66, 69, 68]
+pair :  (69, 66)
+ORDER error
+[64, 67, 69, 69, 68]
+pair :  (69, 69)
+ORDER error
+test out : (False, 'ORDER ERROR')
+pair :  (69, 69)
+ORDER error
+defactor :  [64, 67, 66, 69, 68]
+pair :  (67, 66)
+ORDER error
+False [64, 67, 69, 66, 69, 68] ORDER ERROR
+
+Start
+[43, 45, 48, 50, 49, 49]
+pair :  (50, 49)
+ORDER error
+[43, 45, 48, 50, 49]
+pair :  (50, 49)
+ORDER error
+test out : (False, 'ORDER ERROR')
+pair :  (50, 49)
+ORDER error
+defactor :  [43, 45, 48, 49, 49]
+pair :  (49, 49)
+ORDER error
+False [43, 45, 48, 50, 49, 49] ORDER ERROR
+
+Start
+[77, 78, 81, 78, 81, 83, 87]
+pair :  (81, 78)
+ORDER error
+[77, 78, 81, 81, 83, 87]
+pair :  (81, 81)
+ORDER error
+test out : (False, 'ORDER ERROR')
+pair :  (81, 81)
+ORDER error
+defactor :  [77, 78, 78, 81, 83, 87]
+pair :  (78, 78)
+ORDER error
+False [77, 78, 81, 78, 81, 83, 87] ORDER ERROR
+
+Start
+[3, 4, 7, 8, 6, 12]
+pair :  (8, 6)
+ORDER error
+[3, 4, 7, 8, 12]
+(8, 12)
+GAP error
+test out : (False, 'GAP ERROR')
+(8, 12)
+GAP error
+defactor :  [3, 4, 7, 6, 12]
+pair :  (7, 6)
+ORDER error
+False [3, 4, 7, 8, 6, 12] ORDER ERROR
+
+Start
+[73, 75, 75, 76, 77, 80]
+pair :  (75, 75)
+ORDER error
+[73, 75, 76, 77, 80]
+test out : (True, 'OKAY')
+
+Start
+[86, 89, 90, 93, 93, 95, 94]
+pair :  (93, 93)
+ORDER error
+[86, 89, 90, 93, 95, 94]
+pair :  (95, 94)
+ORDER error
+test out : (False, 'ORDER ERROR')
+pair :  (95, 94)
+ORDER error
+defactor :  [86, 89, 90, 93, 95, 94]
+pair :  (95, 94)
+ORDER error
+False [86, 89, 90, 93, 93, 95, 94] ORDER ERROR
+
+Start
+[13, 16, 17, 20, 20, 20]
+pair :  (20, 20)
+ORDER error
+[13, 16, 17, 20, 20]
+pair :  (20, 20)
+ORDER error
+test out : (False, 'ORDER ERROR')
+pair :  (20, 20)
+ORDER error
+defactor :  [13, 16, 17, 20, 20]
+pair :  (20, 20)
+ORDER error
+False [13, 16, 17, 20, 20, 20] ORDER ERROR
+
+Start
+[55, 57, 57, 60, 64]
+pair :  (57, 57)
+ORDER error
+[55, 57, 60, 64]
+(60, 64)
+GAP error
+test out : (False, 'GAP ERROR')
+(60, 64)
+GAP error
+defactor :  [55, 57, 60, 64]
+(60, 64)
+GAP error
+False [55, 57, 57, 60, 64] GAP ERROR
+
+Start
+[1, 3, 6, 6, 8, 11, 17]
+pair :  (6, 6)
+ORDER error
+[1, 3, 6, 8, 11, 17]
+(11, 17)
+GAP error
+test out : (False, 'GAP ERROR')
+(11, 17)
+GAP error
+defactor :  [1, 3, 6, 8, 11, 17]
+(11, 17)
+GAP error
+False [1, 3, 6, 6, 8, 11, 17] GAP ERROR
+
+Start
+[41, 43, 46, 50, 53]
+(46, 50)
+GAP error
+[41, 43, 46, 53]
+(46, 53)
+GAP error
+False [41, 43, 46, 50, 53] GAP ERROR
+
+Start
+[47, 50, 54, 57, 58, 61, 63, 60]
+(50, 54)
+GAP error
+[47, 50, 57, 58, 61, 63, 60]
+(50, 57)
+GAP error
+False [47, 50, 54, 57, 58, 61, 63, 60] GAP ERROR
+
+Start
+[33, 34, 35, 36, 38, 40, 44, 44]
+(40, 44)
+GAP error
+[33, 34, 35, 36, 38, 40, 44]
+(40, 44)
+GAP error
+False [33, 34, 35, 36, 38, 40, 44, 44] GAP ERROR
+
+Start
+[61, 63, 67, 69, 71, 73, 77]
+(63, 67)
+GAP error
+[61, 63, 69, 71, 73, 77]
+(63, 69)
+GAP error
+False [61, 63, 67, 69, 71, 73, 77] GAP ERROR
+
+Start
+[68, 71, 74, 75, 78, 82, 89]
+(78, 82)
+GAP error
+[68, 71, 74, 75, 78, 89]
+(78, 89)
+GAP error
+False [68, 71, 74, 75, 78, 82, 89] GAP ERROR
+
+Start
+[5, 6, 12, 14, 16, 17, 18]
+(6, 12)
+GAP error
+[5, 6, 14, 16, 17, 18]
+(6, 14)
+GAP error
+False [5, 6, 12, 14, 16, 17, 18] GAP ERROR
+
+Start
+[30, 31, 36, 37, 38, 37]
+(31, 36)
+GAP error
+[30, 31, 37, 38, 37]
+(31, 37)
+GAP error
+False [30, 31, 36, 37, 38, 37] GAP ERROR
+
+Start
+[57, 60, 67, 69, 71, 73, 73]
+(60, 67)
+GAP error
+[57, 60, 69, 71, 73, 73]
+(60, 69)
+GAP error
+False [57, 60, 67, 69, 71, 73, 73] GAP ERROR
+
+Start
+[47, 50, 52, 59, 61, 62, 65, 69]
+(52, 59)
+GAP error
+[47, 50, 52, 61, 62, 65, 69]
+(52, 61)
+GAP error
+False [47, 50, 52, 59, 61, 62, 65, 69] GAP ERROR
+
+Start
+[8, 9, 11, 16, 18, 25]
+(11, 16)
+GAP error
+[8, 9, 11, 18, 25]
+(11, 18)
+GAP error
+False [8, 9, 11, 16, 18, 25] GAP ERROR
+
+Start
+[6, 4, 7, 8, 10, 11]
+pair :  (4, 7)
+ORDER error
+[6, 4, 8, 10, 11]
+pair :  (4, 8)
+ORDER error
+test out : (False, 'ORDER ERROR')
+pair :  (4, 8)
+ORDER error
+defactor :  [6, 7, 8, 10, 11]
+
+Start
+[30, 27, 29, 32, 31]
+pair :  (27, 29)
+ORDER error
+[30, 27, 32, 31]
+pair :  (27, 32)
+ORDER error
+test out : (False, 'ORDER ERROR')
+pair :  (27, 32)
+ORDER error
+defactor :  [30, 29, 32, 31]
+pair :  (29, 32)
+ORDER error
+False [30, 27, 29, 32, 31] ORDER ERROR
+
+Start
+[33, 31, 34, 35, 35]
+pair :  (31, 34)
+ORDER error
+[33, 31, 35, 35]
+pair :  (31, 35)
+ORDER error
+test out : (False, 'ORDER ERROR')
+pair :  (31, 35)
+ORDER error
+defactor :  [33, 34, 35, 35]
+pair :  (35, 35)
+ORDER error
+False [33, 31, 34, 35, 35] ORDER ERROR
+
+Start
+[53, 50, 52, 55, 56, 60]
+pair :  (50, 52)
+ORDER error
+[53, 50, 55, 56, 60]
+pair :  (50, 55)
+ORDER error
+test out : (False, 'ORDER ERROR')
+pair :  (50, 55)
+ORDER error
+defactor :  [53, 52, 55, 56, 60]
+pair :  (52, 55)
+ORDER error
+False [53, 50, 52, 55, 56, 60] ORDER ERROR
+
+Start
+[54, 51, 53, 56, 63]
+pair :  (51, 53)
+ORDER error
+[54, 51, 56, 63]
+pair :  (51, 56)
+ORDER error
+test out : (False, 'ORDER ERROR')
+pair :  (51, 56)
+ORDER error
+defactor :  [54, 53, 56, 63]
+pair :  (53, 56)
+ORDER error
+False [54, 51, 53, 56, 63] ORDER ERROR
+
+Start
+[33, 31, 33, 34, 31, 33]
+pair :  (31, 33)
+ORDER error
+[33, 31, 34, 31, 33]
+pair :  (31, 34)
+ORDER error
+test out : (False, 'ORDER ERROR')
+pair :  (31, 34)
+ORDER error
+defactor :  [33, 33, 34, 31, 33]
+me
+False [33, 31, 33, 34, 31, 33] FIRST TWO EQUAL
+
+Start
+[44, 42, 41, 43, 46, 48, 49, 48]
+pair :  (41, 43)
+ORDER error
+[44, 42, 41, 46, 48, 49, 48]
+pair :  (41, 46)
+ORDER error
+test out : (False, 'ORDER ERROR')
+pair :  (41, 46)
+ORDER error
+defactor :  [44, 42, 43, 46, 48, 49, 48]
+pair :  (42, 43)
+ORDER error
+False [44, 42, 41, 43, 46, 48, 49, 48] ORDER ERROR
+
+Start
+[33, 32, 33, 31, 34, 34]
+pair :  (32, 33)
+ORDER error
+[33, 32, 31, 34, 34]
+pair :  (31, 34)
+ORDER error
+test out : (False, 'ORDER ERROR')
+pair :  (31, 34)
+ORDER error
+defactor :  [33, 33, 31, 34, 34]
+me
+False [33, 32, 33, 31, 34, 34] FIRST TWO EQUAL
+
+Start
+[48, 45, 43, 46, 50]
+pair :  (43, 46)
+ORDER error
+[48, 45, 43, 50]
+pair :  (43, 50)
+ORDER error
+test out : (False, 'ORDER ERROR')
+pair :  (43, 50)
+ORDER error
+defactor :  [48, 45, 46, 50]
+pair :  (45, 46)
+ORDER error
+False [48, 45, 43, 46, 50] ORDER ERROR
+
+Start
+[91, 90, 89, 90, 91, 96]
+pair :  (89, 90)
+ORDER error
+[91, 90, 89, 91, 96]
+pair :  (89, 91)
+ORDER error
+test out : (False, 'ORDER ERROR')
+pair :  (89, 91)
+ORDER error
+defactor :  [91, 90, 90, 91, 96]
+pair :  (90, 90)
+ORDER error
+False [91, 90, 89, 90, 91, 96] ORDER ERROR
+
+Start
+[39, 36, 39, 42, 42, 43, 46, 48]
+pair :  (36, 39)
+ORDER error
+[39, 36, 42, 42, 43, 46, 48]
+pair :  (36, 42)
+ORDER error
+test out : (False, 'ORDER ERROR')
+pair :  (36, 42)
+ORDER error
+defactor :  [39, 39, 42, 42, 43, 46, 48]
+me
+False [39, 36, 39, 42, 42, 43, 46, 48] FIRST TWO EQUAL
+
+Start
+[59, 58, 59, 61, 64, 64, 63]
+pair :  (58, 59)
+ORDER error
+[59, 58, 61, 64, 64, 63]
+pair :  (58, 61)
+ORDER error
+test out : (False, 'ORDER ERROR')
+pair :  (58, 61)
+ORDER error
+defactor :  [59, 59, 61, 64, 64, 63]
+me
+False [59, 58, 59, 61, 64, 64, 63] FIRST TWO EQUAL
+
+Start
+[68, 65, 68, 68, 71, 71]
+pair :  (65, 68)
+ORDER error
+[68, 65, 68, 71, 71]
+pair :  (65, 68)
+ORDER error
+test out : (False, 'ORDER ERROR')
+pair :  (65, 68)
+ORDER error
+defactor :  [68, 68, 68, 71, 71]
+me
+False [68, 65, 68, 68, 71, 71] FIRST TWO EQUAL
+
+Start
+[40, 38, 38, 39, 43]
+pair :  (38, 38)
+ORDER error
+[40, 38, 39, 43]
+pair :  (38, 39)
+ORDER error
+test out : (False, 'ORDER ERROR')
+pair :  (38, 39)
+ORDER error
+defactor :  [40, 38, 39, 43]
+pair :  (38, 39)
+ORDER error
+False [40, 38, 38, 39, 43] ORDER ERROR
+
+Start
+[54, 53, 53, 55, 57, 62]
+pair :  (53, 53)
+ORDER error
+[54, 53, 55, 57, 62]
+pair :  (53, 55)
+ORDER error
+test out : (False, 'ORDER ERROR')
+pair :  (53, 55)
+ORDER error
+defactor :  [54, 53, 55, 57, 62]
+pair :  (53, 55)
+ORDER error
+False [54, 53, 53, 55, 57, 62] ORDER ERROR
+
+Start
+[45, 44, 47, 51, 53]
+pair :  (44, 47)
+ORDER error
+[45, 44, 51, 53]
+pair :  (44, 51)
+ORDER error
+test out : (False, 'ORDER ERROR')
+pair :  (44, 51)
+ORDER error
+defactor :  [45, 47, 51, 53]
+(47, 51)
+GAP error
+False [45, 44, 47, 51, 53] GAP ERROR
+
+Start
+[42, 41, 43, 45, 46, 50, 53, 50]
+pair :  (41, 43)
+ORDER error
+[42, 41, 45, 46, 50, 53, 50]
+pair :  (41, 45)
+ORDER error
+test out : (False, 'ORDER ERROR')
+pair :  (41, 45)
+ORDER error
+defactor :  [42, 43, 45, 46, 50, 53, 50]
+(46, 50)
+GAP error
+False [42, 41, 43, 45, 46, 50, 53, 50] GAP ERROR
+
+Start
+[55, 54, 56, 59, 60, 63, 67, 67]
+pair :  (54, 56)
+ORDER error
+[55, 54, 59, 60, 63, 67, 67]
+pair :  (54, 59)
+ORDER error
+test out : (False, 'ORDER ERROR')
+pair :  (54, 59)
+ORDER error
+defactor :  [55, 56, 59, 60, 63, 67, 67]
+(63, 67)
+GAP error
+False [55, 54, 56, 59, 60, 63, 67, 67] GAP ERROR
+
+Start
+[81, 79, 80, 84, 87, 91]
+pair :  (79, 80)
+ORDER error
+[81, 79, 84, 87, 91]
+pair :  (79, 84)
+ORDER error
+test out : (False, 'ORDER ERROR')
+pair :  (79, 84)
+ORDER error
+defactor :  [81, 80, 84, 87, 91]
+pair :  (80, 84)
+ORDER error
+False [81, 79, 80, 84, 87, 91] ORDER ERROR
+
+Start
+[75, 73, 74, 78, 79, 81, 87]
+pair :  (73, 74)
+ORDER error
+[75, 73, 78, 79, 81, 87]
+pair :  (73, 78)
+ORDER error
+test out : (False, 'ORDER ERROR')
+pair :  (73, 78)
+ORDER error
+defactor :  [75, 74, 78, 79, 81, 87]
+pair :  (74, 78)
+ORDER error
+False [75, 73, 74, 78, 79, 81, 87] ORDER ERROR
+
+Start
+[22, 21, 23, 30, 33, 34]
+pair :  (21, 23)
+ORDER error
+[22, 21, 30, 33, 34]
+pair :  (21, 30)
+ORDER error
+test out : (False, 'ORDER ERROR')
+pair :  (21, 30)
+ORDER error
+defactor :  [22, 23, 30, 33, 34]
+(23, 30)
+GAP error
+False [22, 21, 23, 30, 33, 34] GAP ERROR
+
+Start
+[46, 44, 50, 51, 52, 51]
+pair :  (44, 50)
+ORDER error
+[46, 44, 51, 52, 51]
+pair :  (44, 51)
+ORDER error
+test out : (False, 'ORDER ERROR')
+pair :  (44, 51)
+ORDER error
+defactor :  [46, 50, 51, 52, 51]
+(46, 50)
+GAP error
+False [46, 44, 50, 51, 52, 51] GAP ERROR
+
+Start
+[5, 3, 8, 9, 11, 12, 14, 14]
+pair :  (3, 8)
+ORDER error
+[5, 3, 9, 11, 12, 14, 14]
+pair :  (3, 9)
+ORDER error
+test out : (False, 'ORDER ERROR')
+pair :  (3, 9)
+ORDER error
+defactor :  [5, 8, 9, 11, 12, 14, 14]
+pair :  (14, 14)
+ORDER error
+False [5, 3, 8, 9, 11, 12, 14, 14] ORDER ERROR
+
+Start
+[88, 86, 88, 94, 98]
+pair :  (86, 88)
+ORDER error
+[88, 86, 94, 98]
+pair :  (86, 94)
+ORDER error
+test out : (False, 'ORDER ERROR')
+pair :  (86, 94)
+ORDER error
+defactor :  [88, 88, 94, 98]
+me
+False [88, 86, 88, 94, 98] FIRST TWO EQUAL
+
+Start
+[13, 10, 12, 13, 14, 19, 24]
+pair :  (10, 12)
+ORDER error
+[13, 10, 13, 14, 19, 24]
+pair :  (10, 13)
+ORDER error
+test out : (False, 'ORDER ERROR')
+pair :  (10, 13)
+ORDER error
+defactor :  [13, 12, 13, 14, 19, 24]
+pair :  (12, 13)
+ORDER error
+False [13, 10, 12, 13, 14, 19, 24] ORDER ERROR
+
+Start
+[59, 59, 62, 64, 65, 67]
+me
+
+Start
+[48, 48, 50, 52, 54, 52]
+me
+pair :  (54, 52)
+ORDER error
+False [48, 48, 50, 52, 54, 52] ORDER ERROR
+
+Start
+[19, 19, 21, 22, 22]
+me
+pair :  (22, 22)
+ORDER error
+False [19, 19, 21, 22, 22] ORDER ERROR
+
+Start
+[91, 91, 92, 93, 97]
+me
+(93, 97)
+GAP error
+False [91, 91, 92, 93, 97] GAP ERROR
+
+Start
+[84, 84, 87, 88, 91, 96]
+me
+(91, 96)
+GAP error
+False [84, 84, 87, 88, 91, 96] GAP ERROR
+
+Start
+[11, 11, 8, 9, 12, 13, 15]
+me
+pair :  (8, 9)
+ORDER error
+False [11, 11, 8, 9, 12, 13, 15] ORDER ERROR
+
+Start
+[42, 42, 43, 45, 44, 43]
+me
+pair :  (45, 44)
+ORDER error
+False [42, 42, 43, 45, 44, 43] ORDER ERROR
+
+Start
+[95, 95, 96, 93, 93]
+me
+pair :  (96, 93)
+ORDER error
+False [95, 95, 96, 93, 93] ORDER ERROR
+
+Start
+[86, 86, 88, 89, 86, 88, 89, 93]
+me
+pair :  (89, 86)
+ORDER error
+False [86, 86, 88, 89, 86, 88, 89, 93] ORDER ERROR
+
+Start
+[33, 33, 34, 35, 34, 35, 40]
+me
+pair :  (35, 34)
+ORDER error
+False [33, 33, 34, 35, 34, 35, 40] ORDER ERROR
+
+Start
+[20, 20, 22, 23, 24, 24, 27]
+me
+pair :  (24, 24)
+ORDER error
+False [20, 20, 22, 23, 24, 24, 27] ORDER ERROR
+
+Start
+[66, 66, 69, 69, 68]
+me
+pair :  (69, 69)
+ORDER error
+False [66, 66, 69, 69, 68] ORDER ERROR
+
+Start
+[58, 58, 61, 64, 64, 65, 66, 66]
+me
+pair :  (64, 64)
+ORDER error
+False [58, 58, 61, 64, 64, 65, 66, 66] ORDER ERROR
+
+Start
+[10, 10, 12, 12, 16]
+me
+pair :  (12, 12)
+ORDER error
+False [10, 10, 12, 12, 16] ORDER ERROR
+
+Start
+[48, 48, 48, 51, 52, 59]
+me
+me
+False [48, 48, 48, 51, 52, 59] FIRST TWO EQUAL
+
+Start
+[43, 43, 46, 47, 51, 52]
+me
+(47, 51)
+GAP error
+False [43, 43, 46, 47, 51, 52] GAP ERROR
+
+Start
+[88, 88, 92, 94, 95, 96, 95]
+me
+(88, 92)
+GAP error
+False [88, 88, 92, 94, 95, 96, 95] GAP ERROR
+
+Start
+[37, 37, 38, 41, 42, 46, 46]
+me
+(42, 46)
+GAP error
+False [37, 37, 38, 41, 42, 46, 46] GAP ERROR
+
+Start
+[10, 10, 11, 15, 19]
+me
+(11, 15)
+GAP error
+False [10, 10, 11, 15, 19] GAP ERROR
+
+Start
+[25, 25, 27, 31, 37]
+me
+(27, 31)
+GAP error
+False [25, 25, 27, 31, 37] GAP ERROR
+
+Start
+[59, 59, 62, 68, 70]
+me
+(62, 68)
+GAP error
+False [59, 59, 62, 68, 70] GAP ERROR
+
+Start
+[29, 29, 32, 37, 38, 36]
+me
+(32, 37)
+GAP error
+False [29, 29, 32, 37, 38, 36] GAP ERROR
+
+Start
+[63, 63, 66, 69, 76, 76]
+me
+(69, 76)
+GAP error
+False [63, 63, 66, 69, 76, 76] GAP ERROR
+
+Start
+[67, 67, 70, 77, 81]
+me
+(70, 77)
+GAP error
+False [67, 67, 70, 77, 81] GAP ERROR
+
+Start
+[14, 14, 16, 22, 24, 31]
+me
+(16, 22)
+GAP error
+False [14, 14, 16, 22, 24, 31] GAP ERROR
+
+Start
+[15, 19, 21, 23, 26, 27, 28]
+(15, 19)
+GAP error
+[15, 21, 23, 26, 27, 28]
+(15, 21)
+GAP error
+False [15, 19, 21, 23, 26, 27, 28] GAP ERROR
+
+Start
+[61, 65, 66, 68, 69, 70, 73, 71]
+(61, 65)
+GAP error
+[61, 66, 68, 69, 70, 73, 71]
+(61, 66)
+GAP error
+False [61, 65, 66, 68, 69, 70, 73, 71] GAP ERROR
+
+Start
+[85, 89, 92, 95, 97, 97]
+(85, 89)
+GAP error
+[85, 92, 95, 97, 97]
+(85, 92)
+GAP error
+False [85, 89, 92, 95, 97, 97] GAP ERROR
+
+Start
+[81, 85, 88, 90, 93, 94, 98]
+(81, 85)
+GAP error
+[81, 88, 90, 93, 94, 98]
+(81, 88)
+GAP error
+False [81, 85, 88, 90, 93, 94, 98] GAP ERROR
+
+Start
+[69, 73, 75, 77, 80, 83, 84, 90]
+(69, 73)
+GAP error
+[69, 75, 77, 80, 83, 84, 90]
+(69, 75)
+GAP error
+False [69, 73, 75, 77, 80, 83, 84, 90] GAP ERROR
+
+Start
+[59, 63, 65, 62, 63]
+(59, 63)
+GAP error
+[59, 65, 62, 63]
+(59, 65)
+GAP error
+False [59, 63, 65, 62, 63] GAP ERROR
+
+Start
+[56, 60, 57, 60, 62, 61]
+(56, 60)
+GAP error
+[56, 57, 60, 62, 61]
+pair :  (62, 61)
+ORDER error
+False [56, 60, 57, 60, 62, 61] ORDER ERROR
+
+Start
+[92, 96, 97, 95, 95]
+(92, 96)
+GAP error
+[92, 97, 95, 95]
+(92, 97)
+GAP error
+False [92, 96, 97, 95, 95] GAP ERROR
+
+Start
+[77, 81, 83, 81, 82, 86]
+(77, 81)
+GAP error
+[77, 83, 81, 82, 86]
+(77, 83)
+GAP error
+False [77, 81, 83, 81, 82, 86] GAP ERROR
+
+Start
+[43, 47, 45, 47, 49, 51, 52, 59]
+(43, 47)
+GAP error
+[43, 45, 47, 49, 51, 52, 59]
+(52, 59)
+GAP error
+False [43, 47, 45, 47, 49, 51, 52, 59] GAP ERROR
+
+Start
+[64, 68, 68, 69, 70]
+(64, 68)
+GAP error
+[64, 68, 69, 70]
+(64, 68)
+GAP error
+False [64, 68, 68, 69, 70] GAP ERROR
+
+Start
+[86, 90, 90, 91, 94, 96, 97, 94]
+(86, 90)
+GAP error
+[86, 90, 91, 94, 96, 97, 94]
+(86, 90)
+GAP error
+False [86, 90, 90, 91, 94, 96, 97, 94] GAP ERROR
+
+Start
+[2, 6, 8, 8, 8]
+(2, 6)
+GAP error
+[2, 8, 8, 8]
+(2, 8)
+GAP error
+False [2, 6, 8, 8, 8] GAP ERROR
+
+Start
+[24, 28, 31, 31, 35]
+(24, 28)
+GAP error
+[24, 31, 31, 35]
+(24, 31)
+GAP error
+False [24, 28, 31, 31, 35] GAP ERROR
+
+Start
+[46, 50, 51, 54, 55, 55, 60]
+(46, 50)
+GAP error
+[46, 51, 54, 55, 55, 60]
+(46, 51)
+GAP error
+False [46, 50, 51, 54, 55, 55, 60] GAP ERROR
+
+Start
+[4, 8, 9, 11, 15, 16]
+(4, 8)
+GAP error
+[4, 9, 11, 15, 16]
+(4, 9)
+GAP error
+False [4, 8, 9, 11, 15, 16] GAP ERROR
+
+Start
+[30, 34, 37, 40, 43, 47, 44]
+(30, 34)
+GAP error
+[30, 37, 40, 43, 47, 44]
+(30, 37)
+GAP error
+False [30, 34, 37, 40, 43, 47, 44] GAP ERROR
+
+Start
+[60, 64, 68, 71, 73, 74, 77, 77]
+(60, 64)
+GAP error
+[60, 68, 71, 73, 74, 77, 77]
+(60, 68)
+GAP error
+False [60, 64, 68, 71, 73, 74, 77, 77] GAP ERROR
+
+Start
+[82, 86, 90, 93, 97]
+(82, 86)
+GAP error
+[82, 90, 93, 97]
+(82, 90)
+GAP error
+False [82, 86, 90, 93, 97] GAP ERROR
+
+Start
+[64, 68, 72, 73, 74, 80]
+(64, 68)
+GAP error
+[64, 72, 73, 74, 80]
+(64, 72)
+GAP error
+False [64, 68, 72, 73, 74, 80] GAP ERROR
+
+Start
+[15, 19, 21, 22, 27, 29, 31]
+(15, 19)
+GAP error
+[15, 21, 22, 27, 29, 31]
+(15, 21)
+GAP error
+False [15, 19, 21, 22, 27, 29, 31] GAP ERROR
+
+Start
+[17, 21, 23, 26, 33, 36, 38, 37]
+(17, 21)
+GAP error
+[17, 23, 26, 33, 36, 38, 37]
+(17, 23)
+GAP error
+False [17, 21, 23, 26, 33, 36, 38, 37] GAP ERROR
+
+Start
+[79, 83, 85, 92, 93, 95, 95]
+(79, 83)
+GAP error
+[79, 85, 92, 93, 95, 95]
+(79, 85)
+GAP error
+False [79, 83, 85, 92, 93, 95, 95] GAP ERROR
+
+Start
+[35, 39, 46, 47, 51]
+(35, 39)
+GAP error
+[35, 46, 47, 51]
+(35, 46)
+GAP error
+False [35, 39, 46, 47, 51] GAP ERROR
+
+Start
+[1, 5, 6, 13, 20]
+(1, 5)
+GAP error
+[1, 6, 13, 20]
+(1, 6)
+GAP error
+False [1, 5, 6, 13, 20] GAP ERROR
+
+Start
+[71, 76, 78, 81, 82, 84]
+(71, 76)
+GAP error
+[71, 78, 81, 82, 84]
+(71, 78)
+GAP error
+False [71, 76, 78, 81, 82, 84] GAP ERROR
+
+Start
+[33, 38, 41, 42, 43, 41]
+(33, 38)
+GAP error
+[33, 41, 42, 43, 41]
+(33, 41)
+GAP error
+False [33, 38, 41, 42, 43, 41] GAP ERROR
+
+Start
+[75, 82, 85, 88, 91, 92, 94, 94]
+(75, 82)
+GAP error
+[75, 85, 88, 91, 92, 94, 94]
+(75, 85)
+GAP error
+False [75, 82, 85, 88, 91, 92, 94, 94] GAP ERROR
+
+Start
+[72, 79, 82, 85, 86, 89, 90, 94]
+(72, 79)
+GAP error
+[72, 82, 85, 86, 89, 90, 94]
+(72, 82)
+GAP error
+False [72, 79, 82, 85, 86, 89, 90, 94] GAP ERROR
+
+Start
+[64, 70, 71, 74, 76, 79, 85]
+(64, 70)
+GAP error
+[64, 71, 74, 76, 79, 85]
+(64, 71)
+GAP error
+False [64, 70, 71, 74, 76, 79, 85] GAP ERROR
+
+Start
+[16, 22, 24, 21, 23]
+(16, 22)
+GAP error
+[16, 24, 21, 23]
+(16, 24)
+GAP error
+False [16, 22, 24, 21, 23] GAP ERROR
+
+Start
+[45, 52, 53, 51, 52, 54, 51]
+(45, 52)
+GAP error
+[45, 53, 51, 52, 54, 51]
+(45, 53)
+GAP error
+False [45, 52, 53, 51, 52, 54, 51] GAP ERROR
+
+Start
+[37, 44, 43, 46, 47, 47]
+(37, 44)
+GAP error
+[37, 43, 46, 47, 47]
+(37, 43)
+GAP error
+False [37, 44, 43, 46, 47, 47] GAP ERROR
+
+Start
+[70, 77, 80, 81, 83, 84, 83, 87]
+(70, 77)
+GAP error
+[70, 80, 81, 83, 84, 83, 87]
+(70, 80)
+GAP error
+False [70, 77, 80, 81, 83, 84, 83, 87] GAP ERROR
+
+Start
+[75, 80, 77, 78, 85]
+(75, 80)
+GAP error
+[75, 77, 78, 85]
+(78, 85)
+GAP error
+False [75, 80, 77, 78, 85] GAP ERROR
+
+Start
+[19, 25, 25, 26, 27, 30]
+(19, 25)
+GAP error
+[19, 25, 26, 27, 30]
+(19, 25)
+GAP error
+False [19, 25, 25, 26, 27, 30] GAP ERROR
+
+Start
+[35, 41, 41, 42, 44, 46, 49, 48]
+(35, 41)
+GAP error
+[35, 41, 42, 44, 46, 49, 48]
+(35, 41)
+GAP error
+False [35, 41, 41, 42, 44, 46, 49, 48] GAP ERROR
+
+Start
+[37, 44, 46, 46, 46]
+(37, 44)
+GAP error
+[37, 46, 46, 46]
+(37, 46)
+GAP error
+False [37, 44, 46, 46, 46] GAP ERROR
+
+Start
+[30, 35, 36, 37, 37, 41]
+(30, 35)
+GAP error
+[30, 36, 37, 37, 41]
+(30, 36)
+GAP error
+False [30, 35, 36, 37, 37, 41] GAP ERROR
+
+Start
+[5, 12, 14, 14, 19]
+(5, 12)
+GAP error
+[5, 14, 14, 19]
+(5, 14)
+GAP error
+False [5, 12, 14, 14, 19] GAP ERROR
+
+Start
+[4, 11, 13, 17, 20, 21, 23, 25]
+(4, 11)
+GAP error
+[4, 13, 17, 20, 21, 23, 25]
+(4, 13)
+GAP error
+False [4, 11, 13, 17, 20, 21, 23, 25] GAP ERROR
+
+Start
+[20, 25, 28, 29, 33, 35, 33]
+(20, 25)
+GAP error
+[20, 28, 29, 33, 35, 33]
+(20, 28)
+GAP error
+False [20, 25, 28, 29, 33, 35, 33] GAP ERROR
+
+Start
+[41, 46, 48, 49, 50, 54, 54]
+(41, 46)
+GAP error
+[41, 48, 49, 50, 54, 54]
+(41, 48)
+GAP error
+False [41, 46, 48, 49, 50, 54, 54] GAP ERROR
+
+Start
+[67, 73, 77, 80, 81, 83, 85, 89]
+(67, 73)
+GAP error
+[67, 77, 80, 81, 83, 85, 89]
+(67, 77)
+GAP error
+False [67, 73, 77, 80, 81, 83, 85, 89] GAP ERROR
+
+Start
+[10, 15, 18, 19, 23, 26, 27, 33]
+(10, 15)
+GAP error
+[10, 18, 19, 23, 26, 27, 33]
+(10, 18)
+GAP error
+False [10, 15, 18, 19, 23, 26, 27, 33] GAP ERROR
+
+Start
+[46, 52, 54, 59, 61, 63]
+(46, 52)
+GAP error
+[46, 54, 59, 61, 63]
+(46, 54)
+GAP error
+False [46, 52, 54, 59, 61, 63] GAP ERROR
+
+Start
+[6, 13, 19, 20, 18]
+(6, 13)
+GAP error
+[6, 19, 20, 18]
+(6, 19)
+GAP error
+False [6, 13, 19, 20, 18] GAP ERROR
+
+Start
+[19, 24, 29, 32, 33, 34, 34]
+(19, 24)
+GAP error
+[19, 29, 32, 33, 34, 34]
+(19, 29)
+GAP error
+False [19, 24, 29, 32, 33, 34, 34] GAP ERROR
+
+Start
+[59, 66, 68, 70, 77, 79, 80, 84]
+(59, 66)
+GAP error
+[59, 68, 70, 77, 79, 80, 84]
+(59, 68)
+GAP error
+False [59, 66, 68, 70, 77, 79, 80, 84] GAP ERROR
+
+Start
+[40, 47, 50, 57, 64]
+(40, 47)
+GAP error
+[40, 50, 57, 64]
+(40, 50)
+GAP error
+False [40, 47, 50, 57, 64] GAP ERROR
+
+Start
+[42, 40, 39, 38, 36, 37]
+pair :  (36, 37)
+ORDER error
+[42, 40, 39, 38, 36]
+test out : (True, 'OKAY')
+
+Start
+[95, 93, 91, 90, 90]
+pair :  (90, 90)
+ORDER error
+[95, 93, 91, 90]
+test out : (True, 'OKAY')
+
+Start
+[44, 42, 39, 38, 35, 34, 32, 28]
+(32, 28)
+GAP error
+[44, 42, 39, 38, 35, 34, 32]
+
+Start
+[73, 70, 68, 66, 61]
+(66, 61)
+GAP error
+[73, 70, 68, 66]
+
+Start
+[19, 16, 17, 15, 14, 12, 11]
+pair :  (16, 17)
+ORDER error
+[19, 16, 15, 14, 12, 11]
+test out : (True, 'OKAY')
+
+Start
+[29, 28, 31, 30, 31]
+pair :  (28, 31)
+ORDER error
+[29, 28, 30, 31]
+pair :  (28, 30)
+ORDER error
+test out : (False, 'ORDER ERROR')
+pair :  (28, 30)
+ORDER error
+defactor :  [29, 31, 30, 31]
+pair :  (31, 30)
+ORDER error
+False [29, 28, 31, 30, 31] ORDER ERROR
+
+Start
+[55, 53, 50, 51, 50, 48, 48]
+pair :  (50, 51)
+ORDER error
+[55, 53, 50, 50, 48, 48]
+pair :  (50, 50)
+ORDER error
+test out : (False, 'ORDER ERROR')
+pair :  (50, 50)
+ORDER error
+defactor :  [55, 53, 51, 50, 48, 48]
+pair :  (48, 48)
+ORDER error
+False [55, 53, 50, 51, 50, 48, 48] ORDER ERROR
+
+Start
+[98, 97, 96, 94, 92, 95, 91]
+pair :  (92, 95)
+ORDER error
+[98, 97, 96, 94, 92, 91]
+test out : (True, 'OKAY')
+
+Start
+[15, 14, 13, 11, 13, 10, 4]
+pair :  (11, 13)
+ORDER error
+[15, 14, 13, 11, 10, 4]
+(10, 4)
+GAP error
+test out : (False, 'GAP ERROR')
+(10, 4)
+GAP error
+defactor :  [15, 14, 13, 13, 10, 4]
+pair :  (13, 13)
+ORDER error
+False [15, 14, 13, 11, 13, 10, 4] ORDER ERROR
+
+Start
+[19, 16, 15, 14, 14, 11, 10]
+pair :  (14, 14)
+ORDER error
+[19, 16, 15, 14, 11, 10]
+test out : (True, 'OKAY')
+
+Start
+[38, 35, 34, 33, 31, 30, 30, 31]
+pair :  (30, 30)
+ORDER error
+[38, 35, 34, 33, 31, 30, 31]
+pair :  (30, 31)
+ORDER error
+test out : (False, 'ORDER ERROR')
+pair :  (30, 31)
+ORDER error
+defactor :  [38, 35, 34, 33, 31, 30, 31]
+pair :  (30, 31)
+ORDER error
+False [38, 35, 34, 33, 31, 30, 30, 31] ORDER ERROR
+
+Start
+[47, 44, 43, 43, 43]
+pair :  (43, 43)
+ORDER error
+[47, 44, 43, 43]
+pair :  (43, 43)
+ORDER error
+test out : (False, 'ORDER ERROR')
+pair :  (43, 43)
+ORDER error
+defactor :  [47, 44, 43, 43]
+pair :  (43, 43)
+ORDER error
+False [47, 44, 43, 43, 43] ORDER ERROR
+
+Start
+[24, 21, 18, 18, 17, 16, 14, 10]
+pair :  (18, 18)
+ORDER error
+[24, 21, 18, 17, 16, 14, 10]
+(14, 10)
+GAP error
+test out : (False, 'GAP ERROR')
+(14, 10)
+GAP error
+defactor :  [24, 21, 18, 17, 16, 14, 10]
+(14, 10)
+GAP error
+False [24, 21, 18, 18, 17, 16, 14, 10] GAP ERROR
+
+Start
+[93, 92, 90, 90, 88, 82]
+pair :  (90, 90)
+ORDER error
+[93, 92, 90, 88, 82]
+(88, 82)
+GAP error
+test out : (False, 'GAP ERROR')
+(88, 82)
+GAP error
+defactor :  [93, 92, 90, 88, 82]
+(88, 82)
+GAP error
+False [93, 92, 90, 90, 88, 82] GAP ERROR
+
+Start
+[75, 73, 72, 68, 65, 63]
+(72, 68)
+GAP error
+[75, 73, 72, 65, 63]
+(72, 65)
+GAP error
+False [75, 73, 72, 68, 65, 63] GAP ERROR
+
+Start
+[77, 76, 75, 72, 71, 69, 65, 68]
+(69, 65)
+GAP error
+[77, 76, 75, 72, 71, 69, 68]
+
+Start
+[80, 79, 78, 74, 73, 73]
+(78, 74)
+GAP error
+[80, 79, 78, 73, 73]
+(78, 73)
+GAP error
+False [80, 79, 78, 74, 73, 73] GAP ERROR
+
+Start
+[39, 37, 34, 30, 29, 25]
+(34, 30)
+GAP error
+[39, 37, 34, 29, 25]
+(34, 29)
+GAP error
+False [39, 37, 34, 30, 29, 25] GAP ERROR
+
+Start
+[17, 16, 14, 10, 3]
+(14, 10)
+GAP error
+[17, 16, 14, 3]
+(14, 3)
+GAP error
+False [17, 16, 14, 10, 3] GAP ERROR
+
+Start
+[37, 34, 28, 26, 24]
+(34, 28)
+GAP error
+[37, 34, 26, 24]
+(34, 26)
+GAP error
+False [37, 34, 28, 26, 24] GAP ERROR
+
+Start
+[79, 77, 74, 68, 69]
+(74, 68)
+GAP error
+[79, 77, 74, 69]
+(74, 69)
+GAP error
+False [79, 77, 74, 68, 69] GAP ERROR
+
+Start
+[75, 73, 71, 64, 62, 61, 60, 60]
+(71, 64)
+GAP error
+[75, 73, 71, 62, 61, 60, 60]
+(71, 62)
+GAP error
+False [75, 73, 71, 64, 62, 61, 60, 60] GAP ERROR
+
+Start
+[19, 17, 15, 8, 4]
+(15, 8)
+GAP error
+[19, 17, 15, 4]
+(15, 4)
+GAP error
+False [19, 17, 15, 8, 4] GAP ERROR
+
+Start
+[25, 24, 18, 17, 14, 8]
+(24, 18)
+GAP error
+[25, 24, 17, 14, 8]
+(24, 17)
+GAP error
+False [25, 24, 18, 17, 14, 8] GAP ERROR
+
+Start
+[54, 55, 52, 50, 48, 47, 46, 43]
+pair :  (55, 52)
+ORDER error
+[54, 55, 50, 48, 47, 46, 43]
+pair :  (55, 50)
+ORDER error
+test out : (False, 'ORDER ERROR')
+pair :  (55, 50)
+ORDER error
+defactor :  [54, 52, 50, 48, 47, 46, 43]
+
+Start
+[11, 14, 12, 11, 8, 7, 6, 9]
+pair :  (14, 12)
+ORDER error
+[11, 14, 11, 8, 7, 6, 9]
+pair :  (14, 11)
+ORDER error
+test out : (False, 'ORDER ERROR')
+pair :  (14, 11)
+ORDER error
+defactor :  [11, 12, 11, 8, 7, 6, 9]
+pair :  (12, 11)
+ORDER error
+False [11, 14, 12, 11, 8, 7, 6, 9] ORDER ERROR
+
+Start
+[93, 95, 94, 92, 90, 89, 89]
+pair :  (95, 94)
+ORDER error
+[93, 95, 92, 90, 89, 89]
+pair :  (95, 92)
+ORDER error
+test out : (False, 'ORDER ERROR')
+pair :  (95, 92)
+ORDER error
+defactor :  [93, 94, 92, 90, 89, 89]
+pair :  (94, 92)
+ORDER error
+False [93, 95, 94, 92, 90, 89, 89] ORDER ERROR
+
+Start
+[21, 24, 21, 18, 14]
+pair :  (24, 21)
+ORDER error
+[21, 24, 18, 14]
+pair :  (24, 18)
+ORDER error
+test out : (False, 'ORDER ERROR')
+pair :  (24, 18)
+ORDER error
+defactor :  [21, 21, 18, 14]
+me
+False [21, 24, 21, 18, 14] FIRST TWO EQUAL
+
+Start
+[13, 14, 13, 11, 9, 3]
+pair :  (14, 13)
+ORDER error
+[13, 14, 11, 9, 3]
+pair :  (14, 11)
+ORDER error
+test out : (False, 'ORDER ERROR')
+pair :  (14, 11)
+ORDER error
+defactor :  [13, 13, 11, 9, 3]
+me
+False [13, 14, 13, 11, 9, 3] FIRST TWO EQUAL
+
+Start
+[66, 67, 66, 64, 62, 61, 63, 62]
+pair :  (67, 66)
+ORDER error
+[66, 67, 64, 62, 61, 63, 62]
+pair :  (67, 64)
+ORDER error
+test out : (False, 'ORDER ERROR')
+pair :  (67, 64)
+ORDER error
+defactor :  [66, 66, 64, 62, 61, 63, 62]
+me
+False [66, 67, 66, 64, 62, 61, 63, 62] FIRST TWO EQUAL
+
+Start
+[27, 29, 31, 29, 28, 26, 28]
+pair :  (31, 29)
+ORDER error
+[27, 29, 31, 28, 26, 28]
+pair :  (31, 28)
+ORDER error
+test out : (False, 'ORDER ERROR')
+pair :  (31, 28)
+ORDER error
+defactor :  [27, 29, 29, 28, 26, 28]
+pair :  (29, 29)
+ORDER error
+False [27, 29, 31, 29, 28, 26, 28] ORDER ERROR
+
+Start
+[76, 77, 79, 76, 73, 73]
+pair :  (79, 76)
+ORDER error
+[76, 77, 79, 73, 73]
+pair :  (79, 73)
+ORDER error
+test out : (False, 'ORDER ERROR')
+pair :  (79, 73)
+ORDER error
+defactor :  [76, 77, 76, 73, 73]
+pair :  (77, 76)
+ORDER error
+False [76, 77, 79, 76, 73, 73] ORDER ERROR
+
+Start
+[33, 36, 33, 34, 33, 30, 26]
+pair :  (36, 33)
+ORDER error
+[33, 36, 34, 33, 30, 26]
+pair :  (36, 34)
+ORDER error
+test out : (False, 'ORDER ERROR')
+pair :  (36, 34)
+ORDER error
+defactor :  [33, 33, 34, 33, 30, 26]
+me
+False [33, 36, 33, 34, 33, 30, 26] FIRST TWO EQUAL
+
+Start
+[71, 72, 69, 68, 66, 69, 66, 60]
+pair :  (72, 69)
+ORDER error
+[71, 72, 68, 66, 69, 66, 60]
+pair :  (72, 68)
+ORDER error
+test out : (False, 'ORDER ERROR')
+pair :  (72, 68)
+ORDER error
+defactor :  [71, 69, 68, 66, 69, 66, 60]
+pair :  (66, 69)
+ORDER error
+False [71, 72, 69, 68, 66, 69, 66, 60] ORDER ERROR
+
+Start
+[73, 75, 74, 71, 71, 68]
+pair :  (75, 74)
+ORDER error
+[73, 75, 71, 71, 68]
+pair :  (75, 71)
+ORDER error
+test out : (False, 'ORDER ERROR')
+pair :  (75, 71)
+ORDER error
+defactor :  [73, 74, 71, 71, 68]
+pair :  (74, 71)
+ORDER error
+False [73, 75, 74, 71, 71, 68] ORDER ERROR
+
+Start
+[8, 11, 9, 8, 7, 7, 6, 8]
+pair :  (11, 9)
+ORDER error
+[8, 11, 8, 7, 7, 6, 8]
+pair :  (11, 8)
+ORDER error
+test out : (False, 'ORDER ERROR')
+pair :  (11, 8)
+ORDER error
+defactor :  [8, 9, 8, 7, 7, 6, 8]
+pair :  (9, 8)
+ORDER error
+False [8, 11, 9, 8, 7, 7, 6, 8] ORDER ERROR
+
+Start
+[21, 23, 23, 21, 18, 18]
+pair :  (23, 23)
+ORDER error
+[21, 23, 21, 18, 18]
+pair :  (23, 21)
+ORDER error
+test out : (False, 'ORDER ERROR')
+pair :  (23, 21)
+ORDER error
+defactor :  [21, 23, 21, 18, 18]
+pair :  (23, 21)
+ORDER error
+False [21, 23, 23, 21, 18, 18] ORDER ERROR
+
+Start
+[91, 94, 91, 88, 86, 86, 83, 79]
+pair :  (94, 91)
+ORDER error
+[91, 94, 88, 86, 86, 83, 79]
+pair :  (94, 88)
+ORDER error
+test out : (False, 'ORDER ERROR')
+pair :  (94, 88)
+ORDER error
+defactor :  [91, 91, 88, 86, 86, 83, 79]
+me
+False [91, 94, 91, 88, 86, 86, 83, 79] FIRST TWO EQUAL
+
+Start
+[72, 73, 70, 67, 67, 66, 63, 58]
+pair :  (73, 70)
+ORDER error
+[72, 73, 67, 67, 66, 63, 58]
+pair :  (73, 67)
+ORDER error
+test out : (False, 'ORDER ERROR')
+pair :  (73, 67)
+ORDER error
+defactor :  [72, 70, 67, 67, 66, 63, 58]
+pair :  (67, 67)
+ORDER error
+False [72, 73, 70, 67, 67, 66, 63, 58] ORDER ERROR
+
+Start
+[45, 48, 44, 42, 40, 37]
+pair :  (48, 44)
+ORDER error
+[45, 48, 42, 40, 37]
+pair :  (48, 42)
+ORDER error
+test out : (False, 'ORDER ERROR')
+pair :  (48, 42)
+ORDER error
+defactor :  [45, 44, 42, 40, 37]
+
+Start
+[41, 44, 40, 39, 36, 37]
+pair :  (44, 40)
+ORDER error
+[41, 44, 39, 36, 37]
+pair :  (44, 39)
+ORDER error
+test out : (False, 'ORDER ERROR')
+pair :  (44, 39)
+ORDER error
+defactor :  [41, 40, 39, 36, 37]
+pair :  (36, 37)
+ORDER error
+False [41, 44, 40, 39, 36, 37] ORDER ERROR
+
+Start
+[58, 60, 56, 54, 53, 52, 52]
+pair :  (60, 56)
+ORDER error
+[58, 60, 54, 53, 52, 52]
+pair :  (60, 54)
+ORDER error
+test out : (False, 'ORDER ERROR')
+pair :  (60, 54)
+ORDER error
+defactor :  [58, 56, 54, 53, 52, 52]
+pair :  (52, 52)
+ORDER error
+False [58, 60, 56, 54, 53, 52, 52] ORDER ERROR
+
+Start
+[74, 77, 73, 72, 69, 68, 64]
+pair :  (77, 73)
+ORDER error
+[74, 77, 72, 69, 68, 64]
+pair :  (77, 72)
+ORDER error
+test out : (False, 'ORDER ERROR')
+pair :  (77, 72)
+ORDER error
+defactor :  [74, 73, 72, 69, 68, 64]
+(68, 64)
+GAP error
+False [74, 77, 73, 72, 69, 68, 64] GAP ERROR
+
+Start
+[16, 18, 17, 13, 10, 8, 2]
+pair :  (18, 17)
+ORDER error
+[16, 18, 13, 10, 8, 2]
+pair :  (18, 13)
+ORDER error
+test out : (False, 'ORDER ERROR')
+pair :  (18, 13)
+ORDER error
+defactor :  [16, 17, 13, 10, 8, 2]
+pair :  (17, 13)
+ORDER error
+False [16, 18, 17, 13, 10, 8, 2] ORDER ERROR
+
+Start
+[94, 95, 93, 92, 91, 85, 82, 80]
+pair :  (95, 93)
+ORDER error
+[94, 95, 92, 91, 85, 82, 80]
+pair :  (95, 92)
+ORDER error
+test out : (False, 'ORDER ERROR')
+pair :  (95, 92)
+ORDER error
+defactor :  [94, 93, 92, 91, 85, 82, 80]
+(91, 85)
+GAP error
+False [94, 95, 93, 92, 91, 85, 82, 80] GAP ERROR
+
+Start
+[88, 91, 86, 85, 84, 83, 86]
+pair :  (91, 86)
+ORDER error
+[88, 91, 85, 84, 83, 86]
+pair :  (91, 85)
+ORDER error
+test out : (False, 'ORDER ERROR')
+pair :  (91, 85)
+ORDER error
+defactor :  [88, 86, 85, 84, 83, 86]
+pair :  (83, 86)
+ORDER error
+False [88, 91, 86, 85, 84, 83, 86] ORDER ERROR
+
+Start
+[54, 56, 55, 50, 47, 47]
+pair :  (56, 55)
+ORDER error
+[54, 56, 50, 47, 47]
+pair :  (56, 50)
+ORDER error
+test out : (False, 'ORDER ERROR')
+pair :  (56, 50)
+ORDER error
+defactor :  [54, 55, 50, 47, 47]
+pair :  (55, 50)
+ORDER error
+False [54, 56, 55, 50, 47, 47] ORDER ERROR
+
+Start
+[49, 50, 47, 44, 37, 33]
+pair :  (50, 47)
+ORDER error
+[49, 50, 44, 37, 33]
+pair :  (50, 44)
+ORDER error
+test out : (False, 'ORDER ERROR')
+pair :  (50, 44)
+ORDER error
+defactor :  [49, 47, 44, 37, 33]
+(44, 37)
+GAP error
+False [49, 50, 47, 44, 37, 33] GAP ERROR
+
+Start
+[30, 33, 32, 29, 22, 21, 18, 13]
+pair :  (33, 32)
+ORDER error
+[30, 33, 29, 22, 21, 18, 13]
+pair :  (33, 29)
+ORDER error
+test out : (False, 'ORDER ERROR')
+pair :  (33, 29)
+ORDER error
+defactor :  [30, 32, 29, 22, 21, 18, 13]
+pair :  (32, 29)
+ORDER error
+False [30, 33, 32, 29, 22, 21, 18, 13] ORDER ERROR
+
+Start
+[67, 67, 66, 64, 63, 61, 59]
+me
+
+Start
+[39, 39, 36, 35, 34, 31, 32]
+me
+pair :  (31, 32)
+ORDER error
+False [39, 39, 36, 35, 34, 31, 32] ORDER ERROR
+
+Start
+[24, 24, 21, 19, 17, 16, 15, 15]
+me
+pair :  (15, 15)
+ORDER error
+False [24, 24, 21, 19, 17, 16, 15, 15] ORDER ERROR
+
+Start
+[66, 66, 64, 63, 62, 61, 57]
+me
+(61, 57)
+GAP error
+False [66, 66, 64, 63, 62, 61, 57] GAP ERROR
+
+Start
+[88, 88, 85, 83, 82, 81, 78, 73]
+me
+(78, 73)
+GAP error
+False [88, 88, 85, 83, 82, 81, 78, 73] GAP ERROR
+
+Start
+[37, 37, 34, 33, 30, 32, 29]
+me
+pair :  (30, 32)
+ORDER error
+False [37, 37, 34, 33, 30, 32, 29] ORDER ERROR
+
+Start
+[32, 32, 29, 27, 28, 31]
+me
+pair :  (27, 28)
+ORDER error
+False [32, 32, 29, 27, 28, 31] ORDER ERROR
+
+Start
+[45, 45, 43, 40, 39, 42, 40, 40]
+me
+pair :  (39, 42)
+ORDER error
+False [45, 45, 43, 40, 39, 42, 40, 40] ORDER ERROR
+
+Start
+[7, 7, 5, 7, 6, 2]
+me
+pair :  (5, 7)
+ORDER error
+False [7, 7, 5, 7, 6, 2] ORDER ERROR
+
+Start
+[9, 9, 8, 11, 4]
+me
+pair :  (8, 11)
+ORDER error
+False [9, 9, 8, 11, 4] ORDER ERROR
+
+Start
+[36, 36, 34, 32, 31, 28, 28, 25]
+me
+pair :  (28, 28)
+ORDER error
+False [36, 36, 34, 32, 31, 28, 28, 25] ORDER ERROR
+
+Start
+[35, 35, 35, 32, 31, 33]
+me
+me
+False [35, 35, 35, 32, 31, 33] FIRST TWO EQUAL
+
+Start
+[44, 44, 44, 41, 38, 37, 37]
+me
+me
+False [44, 44, 44, 41, 38, 37, 37] FIRST TWO EQUAL
+
+Start
+[47, 47, 46, 44, 42, 41, 41, 37]
+me
+pair :  (41, 41)
+ORDER error
+False [47, 47, 46, 44, 42, 41, 41, 37] ORDER ERROR
+
+Start
+[29, 29, 27, 27, 25, 24, 19]
+me
+pair :  (27, 27)
+ORDER error
+False [29, 29, 27, 27, 25, 24, 19] ORDER ERROR
+
+Start
+[50, 50, 46, 44, 43, 41]
+me
+(50, 46)
+GAP error
+False [50, 50, 46, 44, 43, 41] GAP ERROR
+
+Start
+[95, 95, 91, 90, 87, 90]
+me
+(95, 91)
+GAP error
+False [95, 95, 91, 90, 87, 90] GAP ERROR
+
+Start
+[21, 21, 20, 19, 18, 17, 13, 13]
+me
+(17, 13)
+GAP error
+False [21, 21, 20, 19, 18, 17, 13, 13] GAP ERROR
+
+Start
+[54, 54, 53, 50, 46, 42]
+me
+(50, 46)
+GAP error
+False [54, 54, 53, 50, 46, 42] GAP ERROR
+
+Start
+[49, 49, 48, 44, 37]
+me
+(48, 44)
+GAP error
+False [49, 49, 48, 44, 37] GAP ERROR
+
+Start
+[80, 80, 78, 73, 71]
+me
+(78, 73)
+GAP error
+False [80, 80, 78, 73, 71] GAP ERROR
+
+Start
+[43, 43, 41, 39, 34, 37]
+me
+(39, 34)
+GAP error
+False [43, 43, 41, 39, 34, 37] GAP ERROR
+
+Start
+[22, 22, 20, 19, 12, 12]
+me
+(19, 12)
+GAP error
+False [22, 22, 20, 19, 12, 12] GAP ERROR
+
+Start
+[42, 42, 36, 34, 30]
+me
+(42, 36)
+GAP error
+False [42, 42, 36, 34, 30] GAP ERROR
+
+Start
+[87, 87, 82, 81, 75]
+me
+(87, 82)
+GAP error
+False [87, 87, 82, 81, 75] GAP ERROR
+
+Start
+[41, 37, 34, 33, 31, 30]
+(41, 37)
+GAP error
+[41, 34, 33, 31, 30]
+(41, 34)
+GAP error
+False [41, 37, 34, 33, 31, 30] GAP ERROR
+
+Start
+[45, 41, 38, 35, 36]
+(45, 41)
+GAP error
+[45, 38, 35, 36]
+(45, 38)
+GAP error
+False [45, 41, 38, 35, 36] GAP ERROR
+
+Start
+[60, 56, 55, 54, 54]
+(60, 56)
+GAP error
+[60, 55, 54, 54]
+(60, 55)
+GAP error
+False [60, 56, 55, 54, 54] GAP ERROR
+
+Start
+[60, 56, 53, 51, 50, 48, 44]
+(60, 56)
+GAP error
+[60, 53, 51, 50, 48, 44]
+(60, 53)
+GAP error
+False [60, 56, 53, 51, 50, 48, 44] GAP ERROR
+
+Start
+[59, 55, 53, 50, 44]
+(59, 55)
+GAP error
+[59, 53, 50, 44]
+(59, 53)
+GAP error
+False [59, 55, 53, 50, 44] GAP ERROR
+
+Start
+[41, 37, 36, 34, 31, 33, 31, 30]
+(41, 37)
+GAP error
+[41, 36, 34, 31, 33, 31, 30]
+(41, 36)
+GAP error
+False [41, 37, 36, 34, 31, 33, 31, 30] GAP ERROR
+
+Start
+[15, 11, 8, 7, 5, 8, 11]
+(15, 11)
+GAP error
+[15, 8, 7, 5, 8, 11]
+(15, 8)
+GAP error
+False [15, 11, 8, 7, 5, 8, 11] GAP ERROR
+
+Start
+[55, 51, 52, 51, 50, 50]
+(55, 51)
+GAP error
+[55, 52, 51, 50, 50]
+pair :  (50, 50)
+ORDER error
+False [55, 51, 52, 51, 50, 50] ORDER ERROR
+
+Start
+[57, 53, 51, 49, 50, 46]
+(57, 53)
+GAP error
+[57, 51, 49, 50, 46]
+(57, 51)
+GAP error
+False [57, 53, 51, 49, 50, 46] GAP ERROR
+
+Start
+[61, 57, 55, 53, 55, 53, 46]
+(61, 57)
+GAP error
+[61, 55, 53, 55, 53, 46]
+(61, 55)
+GAP error
+False [61, 57, 55, 53, 55, 53, 46] GAP ERROR
+
+Start
+[49, 45, 43, 43, 42, 40, 39]
+(49, 45)
+GAP error
+[49, 43, 43, 42, 40, 39]
+(49, 43)
+GAP error
+False [49, 45, 43, 43, 42, 40, 39] GAP ERROR
+
+Start
+[87, 83, 82, 82, 81, 79, 82]
+(87, 83)
+GAP error
+[87, 82, 82, 81, 79, 82]
+(87, 82)
+GAP error
+False [87, 83, 82, 82, 81, 79, 82] GAP ERROR
+
+Start
+[62, 58, 56, 54, 51, 51, 51]
+(62, 58)
+GAP error
+[62, 56, 54, 51, 51, 51]
+(62, 56)
+GAP error
+False [62, 58, 56, 54, 51, 51, 51] GAP ERROR
+
+Start
+[15, 11, 11, 10, 8, 4]
+(15, 11)
+GAP error
+[15, 11, 10, 8, 4]
+(15, 11)
+GAP error
+False [15, 11, 11, 10, 8, 4] GAP ERROR
+
+Start
+[23, 19, 17, 14, 13, 13, 7]
+(23, 19)
+GAP error
+[23, 17, 14, 13, 13, 7]
+(23, 17)
+GAP error
+False [23, 19, 17, 14, 13, 13, 7] GAP ERROR
+
+Start
+[79, 75, 71, 70, 69, 67, 66]
+(79, 75)
+GAP error
+[79, 71, 70, 69, 67, 66]
+(79, 71)
+GAP error
+False [79, 75, 71, 70, 69, 67, 66] GAP ERROR
+
+Start
+[90, 86, 85, 81, 78, 76, 79]
+(90, 86)
+GAP error
+[90, 85, 81, 78, 76, 79]
+(90, 85)
+GAP error
+False [90, 86, 85, 81, 78, 76, 79] GAP ERROR
+
+Start
+[44, 40, 37, 33, 30, 30]
+(44, 40)
+GAP error
+[44, 37, 33, 30, 30]
+(44, 37)
+GAP error
+False [44, 40, 37, 33, 30, 30] GAP ERROR
+
+Start
+[80, 76, 75, 71, 67]
+(80, 76)
+GAP error
+[80, 75, 71, 67]
+(80, 75)
+GAP error
+False [80, 76, 75, 71, 67] GAP ERROR
+
+Start
+[31, 27, 25, 23, 19, 16, 13, 6]
+(31, 27)
+GAP error
+[31, 25, 23, 19, 16, 13, 6]
+(31, 25)
+GAP error
+False [31, 27, 25, 23, 19, 16, 13, 6] GAP ERROR
+
+Start
+[25, 21, 15, 12, 10]
+(25, 21)
+GAP error
+[25, 15, 12, 10]
+(25, 15)
+GAP error
+False [25, 21, 15, 12, 10] GAP ERROR
+
+Start
+[30, 26, 19, 18, 15, 13, 15]
+(30, 26)
+GAP error
+[30, 19, 18, 15, 13, 15]
+(30, 19)
+GAP error
+False [30, 26, 19, 18, 15, 13, 15] GAP ERROR
+
+Start
+[28, 24, 22, 21, 18, 12, 12]
+(28, 24)
+GAP error
+[28, 22, 21, 18, 12, 12]
+(28, 22)
+GAP error
+False [28, 24, 22, 21, 18, 12, 12] GAP ERROR
+
+Start
+[97, 93, 86, 85, 81]
+(97, 93)
+GAP error
+[97, 86, 85, 81]
+(97, 86)
+GAP error
+False [97, 93, 86, 85, 81] GAP ERROR
+
+Start
+[37, 33, 28, 26, 24, 21, 16]
+(37, 33)
+GAP error
+[37, 28, 26, 24, 21, 16]
+(37, 28)
+GAP error
+False [37, 33, 28, 26, 24, 21, 16] GAP ERROR
+
+Start
+[68, 61, 60, 58, 56, 53, 52]
+(68, 61)
+GAP error
+[68, 60, 58, 56, 53, 52]
+(68, 60)
+GAP error
+False [68, 61, 60, 58, 56, 53, 52] GAP ERROR
+
+Start
+[62, 57, 54, 51, 54]
+(62, 57)
+GAP error
+[62, 54, 51, 54]
+(62, 54)
+GAP error
+False [62, 57, 54, 51, 54] GAP ERROR
+
+Start
+[33, 26, 24, 22, 19, 19]
+(33, 26)
+GAP error
+[33, 24, 22, 19, 19]
+(33, 24)
+GAP error
+False [33, 26, 24, 22, 19, 19] GAP ERROR
+
+Start
+[83, 76, 74, 71, 68, 67, 63]
+(83, 76)
+GAP error
+[83, 74, 71, 68, 67, 63]
+(83, 74)
+GAP error
+False [83, 76, 74, 71, 68, 67, 63] GAP ERROR
+
+Start
+[94, 89, 88, 85, 83, 81, 74]
+(94, 89)
+GAP error
+[94, 88, 85, 83, 81, 74]
+(94, 88)
+GAP error
+False [94, 89, 88, 85, 83, 81, 74] GAP ERROR
+
+Start
+[76, 69, 68, 65, 63, 66, 65]
+(76, 69)
+GAP error
+[76, 68, 65, 63, 66, 65]
+(76, 68)
+GAP error
+False [76, 69, 68, 65, 63, 66, 65] GAP ERROR
+
+Start
+[77, 70, 68, 65, 63, 66, 69]
+(77, 70)
+GAP error
+[77, 68, 65, 63, 66, 69]
+(77, 68)
+GAP error
+False [77, 70, 68, 65, 63, 66, 69] GAP ERROR
+
+Start
+[49, 44, 41, 39, 41, 38, 38]
+(49, 44)
+GAP error
+[49, 41, 39, 41, 38, 38]
+(49, 41)
+GAP error
+False [49, 44, 41, 39, 41, 38, 38] GAP ERROR
+
+Start
+[28, 23, 25, 22, 18]
+(28, 23)
+GAP error
+[28, 25, 22, 18]
+(22, 18)
+GAP error
+False [28, 23, 25, 22, 18] GAP ERROR
+
+Start
+[64, 57, 60, 57, 56, 50]
+(64, 57)
+GAP error
+[64, 60, 57, 56, 50]
+(64, 60)
+GAP error
+False [64, 57, 60, 57, 56, 50] GAP ERROR
+
+Start
+[93, 87, 87, 84, 82, 81]
+(93, 87)
+GAP error
+[93, 87, 84, 82, 81]
+(93, 87)
+GAP error
+False [93, 87, 87, 84, 82, 81] GAP ERROR
+
+Start
+[25, 19, 18, 18, 20]
+(25, 19)
+GAP error
+[25, 18, 18, 20]
+(25, 18)
+GAP error
+False [25, 19, 18, 18, 20] GAP ERROR
+
+Start
+[78, 71, 71, 68, 65, 64, 64]
+(78, 71)
+GAP error
+[78, 71, 68, 65, 64, 64]
+(78, 71)
+GAP error
+False [78, 71, 71, 68, 65, 64, 64] GAP ERROR
+
+Start
+[76, 70, 68, 65, 65, 64, 60]
+(76, 70)
+GAP error
+[76, 68, 65, 65, 64, 60]
+(76, 68)
+GAP error
+False [76, 70, 68, 65, 65, 64, 60] GAP ERROR
+
+Start
+[18, 11, 11, 10, 5]
+(18, 11)
+GAP error
+[18, 11, 10, 5]
+(18, 11)
+GAP error
+False [18, 11, 11, 10, 5] GAP ERROR
+
+Start
+[29, 23, 19, 18, 16]
+(29, 23)
+GAP error
+[29, 19, 18, 16]
+(29, 19)
+GAP error
+False [29, 23, 19, 18, 16] GAP ERROR
+
+Start
+[92, 86, 82, 79, 78, 79]
+(92, 86)
+GAP error
+[92, 82, 79, 78, 79]
+(92, 82)
+GAP error
+False [92, 86, 82, 79, 78, 79] GAP ERROR
+
+Start
+[79, 72, 70, 68, 64, 62, 62]
+(79, 72)
+GAP error
+[79, 70, 68, 64, 62, 62]
+(79, 70)
+GAP error
+False [79, 72, 70, 68, 64, 62, 62] GAP ERROR
+
+Start
+[34, 27, 23, 21, 19, 18, 17, 13]
+(34, 27)
+GAP error
+[34, 23, 21, 19, 18, 17, 13]
+(34, 23)
+GAP error
+False [34, 27, 23, 21, 19, 18, 17, 13] GAP ERROR
+
+Start
+[77, 72, 68, 66, 61]
+(77, 72)
+GAP error
+[77, 68, 66, 61]
+(77, 68)
+GAP error
+False [77, 72, 68, 66, 61] GAP ERROR
+
+Start
+[22, 17, 14, 9, 6, 5, 2, 1]
+(22, 17)
+GAP error
+[22, 14, 9, 6, 5, 2, 1]
+(22, 14)
+GAP error
+False [22, 17, 14, 9, 6, 5, 2, 1] GAP ERROR
+
+Start
+[71, 65, 62, 57, 55, 52, 53]
+(71, 65)
+GAP error
+[71, 62, 57, 55, 52, 53]
+(71, 62)
+GAP error
+False [71, 65, 62, 57, 55, 52, 53] GAP ERROR
+
+Start
+[36, 30, 29, 26, 20, 20]
+(36, 30)
+GAP error
+[36, 29, 26, 20, 20]
+(36, 29)
+GAP error
+False [36, 30, 29, 26, 20, 20] GAP ERROR
+
+Start
+[32, 25, 20, 18, 14]
+(32, 25)
+GAP error
+[32, 20, 18, 14]
+(32, 20)
+GAP error
+False [32, 25, 20, 18, 14] GAP ERROR
+
+Start
+[55, 49, 48, 46, 40, 38, 32]
+(55, 49)
+GAP error
+[55, 48, 46, 40, 38, 32]
+(55, 48)
+GAP error
+False [55, 49, 48, 46, 40, 38, 32] GAP ERROR
+
+Start
+[66, 65, 67, 69, 68, 71, 73, 76]
+pair :  (65, 67)
+ORDER error
+[66, 65, 69, 68, 71, 73, 76]
+pair :  (65, 69)
+ORDER error
+test out : (False, 'ORDER ERROR')
+pair :  (65, 69)
+ORDER error
+defactor :  [66, 67, 69, 68, 71, 73, 76]
+pair :  (69, 68)
+ORDER error
+False [66, 65, 67, 69, 68, 71, 73, 76] ORDER ERROR
+
+Start
+[94, 92, 98, 99, 96]
+pair :  (92, 98)
+ORDER error
+[94, 92, 99, 96]
+pair :  (92, 99)
+ORDER error
+test out : (False, 'ORDER ERROR')
+pair :  (92, 99)
+ORDER error
+defactor :  [94, 98, 99, 96]
+(94, 98)
+GAP error
+False [94, 92, 98, 99, 96] GAP ERROR
+
+Start
+[23, 25, 28, 30, 33, 34, 31]
+pair :  (34, 31)
+ORDER error
+[23, 25, 28, 30, 33, 34]
+test out : (True, 'OKAY')
+
+Start
+[49, 48, 45, 43, 41, 35, 29]
+(41, 35)
+GAP error
+[49, 48, 45, 43, 41, 29]
+(41, 29)
+GAP error
+False [49, 48, 45, 43, 41, 35, 29] GAP ERROR
+
+Start
+[29, 35, 38, 39, 41, 43, 44, 44]
+(29, 35)
+GAP error
+[29, 38, 39, 41, 43, 44, 44]
+(29, 38)
+GAP error
+False [29, 35, 38, 39, 41, 43, 44, 44] GAP ERROR
+
+Start
+[35, 39, 42, 49, 49]
+(35, 39)
+GAP error
+[35, 42, 49, 49]
+(35, 42)
+GAP error
+False [35, 39, 42, 49, 49] GAP ERROR
+
+Start
+[11, 15, 17, 20, 24]
+(11, 15)
+GAP error
+[11, 17, 20, 24]
+(11, 17)
+GAP error
+False [11, 15, 17, 20, 24] GAP ERROR
+
+Start
+[61, 61, 68, 69, 70, 73, 74, 74]
+me
+(61, 68)
+GAP error
+False [61, 61, 68, 69, 70, 73, 74, 74] GAP ERROR
+
+Start
+[67, 64, 63, 60, 57, 56, 50, 50]
+(56, 50)
+GAP error
+[67, 64, 63, 60, 57, 56, 50]
+(56, 50)
+GAP error
+False [67, 64, 63, 60, 57, 56, 50, 50] GAP ERROR
+
+Start
+[19, 23, 25, 27, 30, 34, 35, 32]
+(19, 23)
+GAP error
+[19, 25, 27, 30, 34, 35, 32]
+(19, 25)
+GAP error
+False [19, 23, 25, 27, 30, 34, 35, 32] GAP ERROR
+
+Start
+[45, 46, 45, 43, 40, 42, 41, 37]
+pair :  (46, 45)
+ORDER error
+[45, 46, 43, 40, 42, 41, 37]
+pair :  (46, 43)
+ORDER error
+test out : (False, 'ORDER ERROR')
+pair :  (46, 43)
+ORDER error
+defactor :  [45, 45, 43, 40, 42, 41, 37]
+me
+False [45, 46, 45, 43, 40, 42, 41, 37] FIRST TWO EQUAL
+
+Start
+[30, 30, 34, 35, 38, 41, 45]
+me
+(30, 34)
+GAP error
+False [30, 30, 34, 35, 38, 41, 45] GAP ERROR
+
+Start
+[48, 48, 46, 44, 39, 36, 32]
+me
+(44, 39)
+GAP error
+False [48, 48, 46, 44, 39, 36, 32] GAP ERROR
+
+Start
+[45, 45, 47, 49, 50, 54, 59]
+me
+(50, 54)
+GAP error
+False [45, 45, 47, 49, 50, 54, 59] GAP ERROR
+
+Start
+[47, 46, 49, 53, 56, 58, 58]
+pair :  (46, 49)
+ORDER error
+[47, 46, 53, 56, 58, 58]
+pair :  (46, 53)
+ORDER error
+test out : (False, 'ORDER ERROR')
+pair :  (46, 53)
+ORDER error
+defactor :  [47, 49, 53, 56, 58, 58]
+(49, 53)
+GAP error
+False [47, 46, 49, 53, 56, 58, 58] GAP ERROR
+
+Start
+[3, 2, 4, 10, 14]
+pair :  (2, 4)
+ORDER error
+[3, 2, 10, 14]
+pair :  (2, 10)
+ORDER error
+test out : (False, 'ORDER ERROR')
+pair :  (2, 10)
+ORDER error
+defactor :  [3, 4, 10, 14]
+(4, 10)
+GAP error
+False [3, 2, 4, 10, 14] GAP ERROR
+
+Start
+[91, 92, 90, 90, 87, 86, 84]
+pair :  (92, 90)
+ORDER error
+[91, 92, 90, 87, 86, 84]
+pair :  (92, 90)
+ORDER error
+test out : (False, 'ORDER ERROR')
+pair :  (92, 90)
+ORDER error
+defactor :  [91, 90, 90, 87, 86, 84]
+pair :  (90, 90)
+ORDER error
+False [91, 92, 90, 90, 87, 86, 84] ORDER ERROR
+
+Start
+[14, 18, 20, 22, 24, 26, 27, 28]
+(14, 18)
+GAP error
+[14, 20, 22, 24, 26, 27, 28]
+(14, 20)
+GAP error
+False [14, 18, 20, 22, 24, 26, 27, 28] GAP ERROR
+
+Start
+[73, 73, 80, 83, 85, 91]
+me
+(73, 80)
+GAP error
+False [73, 73, 80, 83, 85, 91] GAP ERROR
+
+Start
+[59, 62, 60, 57, 55, 52, 51, 54]
+pair :  (62, 60)
+ORDER error
+[59, 62, 57, 55, 52, 51, 54]
+pair :  (62, 57)
+ORDER error
+test out : (False, 'ORDER ERROR')
+pair :  (62, 57)
+ORDER error
+defactor :  [59, 60, 57, 55, 52, 51, 54]
+pair :  (60, 57)
+ORDER error
+False [59, 62, 60, 57, 55, 52, 51, 54] ORDER ERROR
+
+Start
+[65, 66, 63, 61, 60, 59, 54, 49]
+pair :  (66, 63)
+ORDER error
+[65, 66, 61, 60, 59, 54, 49]
+pair :  (66, 61)
+ORDER error
+test out : (False, 'ORDER ERROR')
+pair :  (66, 61)
+ORDER error
+defactor :  [65, 63, 61, 60, 59, 54, 49]
+(59, 54)
+GAP error
+False [65, 66, 63, 61, 60, 59, 54, 49] GAP ERROR
+
+Start
+[53, 53, 56, 56, 60]
+me
+pair :  (56, 56)
+ORDER error
+False [53, 53, 56, 56, 60] ORDER ERROR
+
+Start
+[16, 14, 17, 18, 17, 16]
+pair :  (14, 17)
+ORDER error
+[16, 14, 18, 17, 16]
+pair :  (14, 18)
+ORDER error
+test out : (False, 'ORDER ERROR')
+pair :  (14, 18)
+ORDER error
+defactor :  [16, 17, 18, 17, 16]
+pair :  (18, 17)
+ORDER error
+False [16, 14, 17, 18, 17, 16] ORDER ERROR
+
+Start
+[77, 77, 79, 82, 84, 86, 86, 89]
+me
+pair :  (86, 86)
+ORDER error
+False [77, 77, 79, 82, 84, 86, 86, 89] ORDER ERROR
+
+Start
+[89, 86, 86, 89, 92, 94]
+pair :  (86, 86)
+ORDER error
+[89, 86, 89, 92, 94]
+pair :  (86, 89)
+ORDER error
+test out : (False, 'ORDER ERROR')
+pair :  (86, 89)
+ORDER error
+defactor :  [89, 86, 89, 92, 94]
+pair :  (86, 89)
+ORDER error
+False [89, 86, 86, 89, 92, 94] ORDER ERROR
+
+Start
+[20, 16, 11, 8, 9]
+(20, 16)
+GAP error
+[20, 11, 8, 9]
+(20, 11)
+GAP error
+False [20, 16, 11, 8, 9] GAP ERROR
+
+Start
+[84, 84, 86, 83, 80, 78, 81]
+me
+pair :  (86, 83)
+ORDER error
+False [84, 84, 86, 83, 80, 78, 81] ORDER ERROR
+
+Start
+[21, 27, 29, 35, 38, 40, 38]
+(21, 27)
+GAP error
+[21, 29, 35, 38, 40, 38]
+(21, 29)
+GAP error
+False [21, 27, 29, 35, 38, 40, 38] GAP ERROR
+
+Start
+[84, 80, 78, 73, 72, 68]
+(84, 80)
+GAP error
+[84, 78, 73, 72, 68]
+(84, 78)
+GAP error
+False [84, 80, 78, 73, 72, 68] GAP ERROR
+
+Start
+[19, 21, 28, 30, 27]
+(21, 28)
+GAP error
+[19, 21, 30, 27]
+(21, 30)
+GAP error
+False [19, 21, 28, 30, 27] GAP ERROR
+
+Start
+[53, 51, 50, 47, 46, 44, 41, 43]
+pair :  (41, 43)
+ORDER error
+[53, 51, 50, 47, 46, 44, 41]
+test out : (True, 'OKAY')
+
+Start
+[42, 43, 43, 40, 39, 33]
+pair :  (43, 43)
+ORDER error
+[42, 43, 40, 39, 33]
+pair :  (43, 40)
+ORDER error
+test out : (False, 'ORDER ERROR')
+pair :  (43, 40)
+ORDER error
+defactor :  [42, 43, 40, 39, 33]
+pair :  (43, 40)
+ORDER error
+False [42, 43, 43, 40, 39, 33] ORDER ERROR
+
+Start
+[10, 10, 14, 17, 20, 21, 23]
+me
+(10, 14)
+GAP error
+False [10, 10, 14, 17, 20, 21, 23] GAP ERROR
+
+Start
+[81, 81, 86, 88, 89, 92, 95]
+me
+(81, 86)
+GAP error
+False [81, 81, 86, 88, 89, 92, 95] GAP ERROR
+
+Start
+[41, 34, 33, 31, 30, 26]
+(41, 34)
+GAP error
+[41, 33, 31, 30, 26]
+(41, 33)
+GAP error
+False [41, 34, 33, 31, 30, 26] GAP ERROR
+
+Start
+[38, 38, 35, 38, 39, 42, 46]
+me
+pair :  (35, 38)
+ORDER error
+False [38, 38, 35, 38, 39, 42, 46] ORDER ERROR
+
+Start
+[54, 54, 51, 54, 53, 48]
+me
+pair :  (51, 54)
+ORDER error
+False [54, 54, 51, 54, 53, 48] ORDER ERROR
+
+Start
+[75, 69, 66, 60, 63]
+(75, 69)
+GAP error
+[75, 66, 60, 63]
+(75, 66)
+GAP error
+False [75, 69, 66, 60, 63] GAP ERROR
+
+Start
+[84, 84, 87, 88, 88]
+me
+pair :  (88, 88)
+ORDER error
+False [84, 84, 87, 88, 88] ORDER ERROR
+
+Start
+[23, 22, 20, 19, 16, 12, 11, 10]
+(16, 12)
+GAP error
+[23, 22, 20, 19, 16, 11, 10]
+(16, 11)
+GAP error
+False [23, 22, 20, 19, 16, 12, 11, 10] GAP ERROR
+
+Start
+[14, 12, 12, 10, 9, 8, 7, 7]
+pair :  (12, 12)
+ORDER error
+[14, 12, 10, 9, 8, 7, 7]
+pair :  (7, 7)
+ORDER error
+test out : (False, 'ORDER ERROR')
+pair :  (7, 7)
+ORDER error
+defactor :  [14, 12, 10, 9, 8, 7, 7]
+pair :  (7, 7)
+ORDER error
+False [14, 12, 12, 10, 9, 8, 7, 7] ORDER ERROR
+
+Start
+[81, 78, 74, 71, 71]
+(78, 74)
+GAP error
+[81, 78, 71, 71]
+(78, 71)
+GAP error
+False [81, 78, 74, 71, 71] GAP ERROR
+
+Start
+[88, 89, 89, 90, 91, 95]
+pair :  (89, 89)
+ORDER error
+[88, 89, 90, 91, 95]
+(91, 95)
+GAP error
+test out : (False, 'GAP ERROR')
+(91, 95)
+GAP error
+defactor :  [88, 89, 90, 91, 95]
+(91, 95)
+GAP error
+False [88, 89, 89, 90, 91, 95] GAP ERROR
+
+Start
+[84, 87, 86, 83, 83, 82, 81, 81]
+pair :  (87, 86)
+ORDER error
+[84, 87, 83, 83, 82, 81, 81]
+pair :  (87, 83)
+ORDER error
+test out : (False, 'ORDER ERROR')
+pair :  (87, 83)
+ORDER error
+defactor :  [84, 86, 83, 83, 82, 81, 81]
+pair :  (86, 83)
+ORDER error
+False [84, 87, 86, 83, 83, 82, 81, 81] ORDER ERROR
+
+Start
+[89, 82, 84, 82, 80, 79]
+(89, 82)
+GAP error
+[89, 84, 82, 80, 79]
+(89, 84)
+GAP error
+False [89, 82, 84, 82, 80, 79] GAP ERROR
+
+Start
+[3, 8, 9, 12, 16, 17, 17]
+(3, 8)
+GAP error
+[3, 9, 12, 16, 17, 17]
+(3, 9)
+GAP error
+False [3, 8, 9, 12, 16, 17, 17] GAP ERROR
+
+Start
+[98, 94, 94, 91, 88]
+(98, 94)
+GAP error
+[98, 94, 91, 88]
+(98, 94)
+GAP error
+False [98, 94, 94, 91, 88] GAP ERROR
+
+Start
+[19, 22, 24, 26, 30, 34]
+(26, 30)
+GAP error
+[19, 22, 24, 26, 34]
+(26, 34)
+GAP error
+False [19, 22, 24, 26, 30, 34] GAP ERROR
+
+Start
+[46, 47, 48, 49, 53, 55, 57, 60]
+(49, 53)
+GAP error
+[46, 47, 48, 49, 55, 57, 60]
+(49, 55)
+GAP error
+False [46, 47, 48, 49, 53, 55, 57, 60] GAP ERROR
+
+Start
+[68, 74, 75, 77, 80, 81, 82, 86]
+(68, 74)
+GAP error
+[68, 75, 77, 80, 81, 82, 86]
+(68, 75)
+GAP error
+False [68, 74, 75, 77, 80, 81, 82, 86] GAP ERROR
+
+Start
+[37, 37, 40, 39, 38]
+me
+pair :  (40, 39)
+ORDER error
+False [37, 37, 40, 39, 38] ORDER ERROR
+
+Start
+[73, 70, 67, 63, 65]
+(67, 63)
+GAP error
+[73, 70, 67, 65]
+
+Start
+[38, 36, 35, 32, 34, 33, 29]
+pair :  (32, 34)
+ORDER error
+[38, 36, 35, 32, 33, 29]
+pair :  (32, 33)
+ORDER error
+test out : (False, 'ORDER ERROR')
+pair :  (32, 33)
+ORDER error
+defactor :  [38, 36, 35, 34, 33, 29]
+(33, 29)
+GAP error
+False [38, 36, 35, 32, 34, 33, 29] GAP ERROR
+
+Start
+[30, 34, 35, 36, 36, 37, 36]
+(30, 34)
+GAP error
+[30, 35, 36, 36, 37, 36]
+(30, 35)
+GAP error
+False [30, 34, 35, 36, 36, 37, 36] GAP ERROR
+
+Start
+[22, 28, 28, 31, 33, 35, 37, 37]
+(22, 28)
+GAP error
+[22, 28, 31, 33, 35, 37, 37]
+(22, 28)
+GAP error
+False [22, 28, 28, 31, 33, 35, 37, 37] GAP ERROR
+
+Start
+[65, 65, 64, 61, 57]
+me
+(61, 57)
+GAP error
+False [65, 65, 64, 61, 57] GAP ERROR
+
+Start
+[35, 33, 32, 30, 29, 29]
+pair :  (29, 29)
+ORDER error
+[35, 33, 32, 30, 29]
+test out : (True, 'OKAY')
+
+Start
+[64, 64, 64, 62, 64]
+me
+me
+False [64, 64, 64, 62, 64] FIRST TWO EQUAL
+
+Start
+[65, 67, 66, 67, 68, 71, 75]
+pair :  (67, 66)
+ORDER error
+[65, 67, 67, 68, 71, 75]
+pair :  (67, 67)
+ORDER error
+test out : (False, 'ORDER ERROR')
+pair :  (67, 67)
+ORDER error
+defactor :  [65, 66, 67, 68, 71, 75]
+(71, 75)
+GAP error
+False [65, 67, 66, 67, 68, 71, 75] GAP ERROR
+
+Start
+[79, 85, 85, 86, 88, 90]
+(79, 85)
+GAP error
+[79, 85, 86, 88, 90]
+(79, 85)
+GAP error
+False [79, 85, 85, 86, 88, 90] GAP ERROR
+
+Start
+[85, 83, 84, 83, 85, 85]
+pair :  (83, 84)
+ORDER error
+[85, 83, 83, 85, 85]
+pair :  (83, 83)
+ORDER error
+test out : (False, 'ORDER ERROR')
+pair :  (83, 83)
+ORDER error
+defactor :  [85, 84, 83, 85, 85]
+pair :  (83, 85)
+ORDER error
+False [85, 83, 84, 83, 85, 85] ORDER ERROR
+
+Start
+[40, 44, 45, 47, 48, 50, 50]
+(40, 44)
+GAP error
+[40, 45, 47, 48, 50, 50]
+(40, 45)
+GAP error
+False [40, 44, 45, 47, 48, 50, 50] GAP ERROR
+
+Start
+[48, 45, 47, 50, 53, 56, 57]
+pair :  (45, 47)
+ORDER error
+[48, 45, 50, 53, 56, 57]
+pair :  (45, 50)
+ORDER error
+test out : (False, 'ORDER ERROR')
+pair :  (45, 50)
+ORDER error
+defactor :  [48, 47, 50, 53, 56, 57]
+pair :  (47, 50)
+ORDER error
+False [48, 45, 47, 50, 53, 56, 57] ORDER ERROR
+
+Start
+[8, 10, 13, 12, 10, 10]
+pair :  (13, 12)
+ORDER error
+[8, 10, 13, 10, 10]
+pair :  (13, 10)
+ORDER error
+test out : (False, 'ORDER ERROR')
+pair :  (13, 10)
+ORDER error
+defactor :  [8, 10, 12, 10, 10]
+pair :  (12, 10)
+ORDER error
+False [8, 10, 13, 12, 10, 10] ORDER ERROR
+
+Start
+[56, 52, 51, 50, 52, 51]
+(56, 52)
+GAP error
+[56, 51, 50, 52, 51]
+(56, 51)
+GAP error
+False [56, 52, 51, 50, 52, 51] GAP ERROR
+
+Start
+[10, 10, 13, 14, 17, 21]
+me
+(17, 21)
+GAP error
+False [10, 10, 13, 14, 17, 21] GAP ERROR
+
+Start
+[77, 70, 67, 60, 58, 54]
+(77, 70)
+GAP error
+[77, 67, 60, 58, 54]
+(77, 67)
+GAP error
+False [77, 70, 67, 60, 58, 54] GAP ERROR
+
+Start
+[49, 49, 46, 43, 42, 41, 39, 34]
+me
+(39, 34)
+GAP error
+False [49, 49, 46, 43, 42, 41, 39, 34] GAP ERROR
+
+Start
+[70, 70, 68, 64, 63, 63]
+me
+(68, 64)
+GAP error
+False [70, 70, 68, 64, 63, 63] GAP ERROR
+
+Start
+[70, 70, 74, 76, 78, 81, 81]
+me
+(70, 74)
+GAP error
+False [70, 70, 74, 76, 78, 81, 81] GAP ERROR
+
+Start
+[81, 82, 81, 80, 79]
+pair :  (82, 81)
+ORDER error
+[81, 82, 80, 79]
+pair :  (82, 80)
+ORDER error
+test out : (False, 'ORDER ERROR')
+pair :  (82, 80)
+ORDER error
+defactor :  [81, 81, 80, 79]
+me
+False [81, 82, 81, 80, 79] FIRST TWO EQUAL
+
+Start
+[79, 79, 78, 74, 70]
+me
+(78, 74)
+GAP error
+False [79, 79, 78, 74, 70] GAP ERROR
+
+Start
+[4, 8, 10, 14, 15, 18]
+(4, 8)
+GAP error
+[4, 10, 14, 15, 18]
+(4, 10)
+GAP error
+False [4, 8, 10, 14, 15, 18] GAP ERROR
+
+Start
+[95, 90, 87, 84, 87, 85, 88]
+(95, 90)
+GAP error
+[95, 87, 84, 87, 85, 88]
+(95, 87)
+GAP error
+False [95, 90, 87, 84, 87, 85, 88] GAP ERROR
+
+Start
+[69, 70, 73, 73, 74, 76, 77]
+pair :  (73, 73)
+ORDER error
+[69, 70, 73, 74, 76, 77]
+test out : (True, 'OKAY')
+
+Start
+[87, 80, 78, 75, 72, 69, 63]
+(87, 80)
+GAP error
+[87, 78, 75, 72, 69, 63]
+(87, 78)
+GAP error
+False [87, 80, 78, 75, 72, 69, 63] GAP ERROR
+
+Start
+[89, 85, 82, 79, 76, 71, 68]
+(89, 85)
+GAP error
+[89, 82, 79, 76, 71, 68]
+(89, 82)
+GAP error
+False [89, 85, 82, 79, 76, 71, 68] GAP ERROR
+
+Start
+[37, 36, 35, 35, 33]
+pair :  (35, 35)
+ORDER error
+[37, 36, 35, 33]
+test out : (True, 'OKAY')
+
+Start
+[21, 25, 26, 31, 35]
+(21, 25)
+GAP error
+[21, 26, 31, 35]
+(21, 26)
+GAP error
+False [21, 25, 26, 31, 35] GAP ERROR
+
+Start
+[40, 44, 49, 51, 52]
+(40, 44)
+GAP error
+[40, 49, 51, 52]
+(40, 49)
+GAP error
+False [40, 44, 49, 51, 52] GAP ERROR
+
+Start
+[43, 44, 44, 47, 48, 51, 54, 53]
+pair :  (44, 44)
+ORDER error
+[43, 44, 47, 48, 51, 54, 53]
+pair :  (54, 53)
+ORDER error
+test out : (False, 'ORDER ERROR')
+pair :  (54, 53)
+ORDER error
+defactor :  [43, 44, 47, 48, 51, 54, 53]
+pair :  (54, 53)
+ORDER error
+False [43, 44, 44, 47, 48, 51, 54, 53] ORDER ERROR
+
+Start
+[79, 82, 86, 87, 90, 93, 95, 95]
+(82, 86)
+GAP error
+[79, 82, 87, 90, 93, 95, 95]
+(82, 87)
+GAP error
+False [79, 82, 86, 87, 90, 93, 95, 95] GAP ERROR
+
+Start
+[12, 19, 22, 27, 29, 31]
+(12, 19)
+GAP error
+[12, 22, 27, 29, 31]
+(12, 22)
+GAP error
+False [12, 19, 22, 27, 29, 31] GAP ERROR
+
+Start
+[19, 15, 14, 13, 12, 12, 8]
+(19, 15)
+GAP error
+[19, 14, 13, 12, 12, 8]
+(19, 14)
+GAP error
+False [19, 15, 14, 13, 12, 12, 8] GAP ERROR
+
+Start
+[56, 56, 59, 61, 61, 64, 64]
+me
+pair :  (61, 61)
+ORDER error
+False [56, 56, 59, 61, 61, 64, 64] ORDER ERROR
+
+Start
+[36, 32, 31, 26, 23, 22, 19, 12]
+(36, 32)
+GAP error
+[36, 31, 26, 23, 22, 19, 12]
+(36, 31)
+GAP error
+False [36, 32, 31, 26, 23, 22, 19, 12] GAP ERROR
+
+Start
+[62, 66, 68, 71, 70, 73, 74, 78]
+(62, 66)
+GAP error
+[62, 68, 71, 70, 73, 74, 78]
+(62, 68)
+GAP error
+False [62, 66, 68, 71, 70, 73, 74, 78] GAP ERROR
+
+Start
+[18, 15, 14, 12, 10, 8, 4]
+(8, 4)
+GAP error
+[18, 15, 14, 12, 10, 8]
+
+Start
+[76, 80, 84, 87, 87]
+(76, 80)
+GAP error
+[76, 84, 87, 87]
+(76, 84)
+GAP error
+False [76, 80, 84, 87, 87] GAP ERROR
+
+Start
+[52, 47, 45, 42, 42, 40]
+(52, 47)
+GAP error
+[52, 45, 42, 42, 40]
+(52, 45)
+GAP error
+False [52, 47, 45, 42, 42, 40] GAP ERROR
+
+Start
+[46, 46, 48, 55, 58, 62]
+me
+(48, 55)
+GAP error
+False [46, 46, 48, 55, 58, 62] GAP ERROR
+
+Start
+[20, 22, 18, 16, 11]
+pair :  (22, 18)
+ORDER error
+[20, 22, 16, 11]
+pair :  (22, 16)
+ORDER error
+test out : (False, 'ORDER ERROR')
+pair :  (22, 16)
+ORDER error
+defactor :  [20, 18, 16, 11]
+(16, 11)
+GAP error
+False [20, 22, 18, 16, 11] GAP ERROR
+
+Start
+[81, 83, 85, 88, 91, 98, 98]
+(91, 98)
+GAP error
+[81, 83, 85, 88, 91, 98]
+(91, 98)
+GAP error
+False [81, 83, 85, 88, 91, 98, 98] GAP ERROR
+
+Start
+[37, 42, 46, 47, 49, 52, 59]
+(37, 42)
+GAP error
+[37, 46, 47, 49, 52, 59]
+(37, 46)
+GAP error
+False [37, 42, 46, 47, 49, 52, 59] GAP ERROR
+
+Start
+[60, 56, 53, 52, 49, 45, 43, 37]
+(60, 56)
+GAP error
+[60, 53, 52, 49, 45, 43, 37]
+(60, 53)
+GAP error
+False [60, 56, 53, 52, 49, 45, 43, 37] GAP ERROR
+
+Start
+[73, 67, 63, 62, 60]
+(73, 67)
+GAP error
+[73, 63, 62, 60]
+(73, 63)
+GAP error
+False [73, 67, 63, 62, 60] GAP ERROR
+
+Start
+[52, 48, 48, 45, 44, 42, 39, 33]
+(52, 48)
+GAP error
+[52, 48, 45, 44, 42, 39, 33]
+(52, 48)
+GAP error
+False [52, 48, 48, 45, 44, 42, 39, 33] GAP ERROR
+
+Start
+[24, 22, 24, 27, 30, 32, 35, 39]
+pair :  (22, 24)
+ORDER error
+[24, 22, 27, 30, 32, 35, 39]
+pair :  (22, 27)
+ORDER error
+test out : (False, 'ORDER ERROR')
+pair :  (22, 27)
+ORDER error
+defactor :  [24, 24, 27, 30, 32, 35, 39]
+me
+False [24, 22, 24, 27, 30, 32, 35, 39] FIRST TWO EQUAL
+
+Start
+[64, 59, 57, 55, 55]
+(64, 59)
+GAP error
+[64, 57, 55, 55]
+(64, 57)
+GAP error
+False [64, 59, 57, 55, 55] GAP ERROR
+
+Start
+[76, 77, 78, 83, 86, 91]
+(78, 83)
+GAP error
+[76, 77, 78, 86, 91]
+(78, 86)
+GAP error
+False [76, 77, 78, 83, 86, 91] GAP ERROR
+
+Start
+[68, 65, 66, 65, 67]
+pair :  (65, 66)
+ORDER error
+[68, 65, 65, 67]
+pair :  (65, 65)
+ORDER error
+test out : (False, 'ORDER ERROR')
+pair :  (65, 65)
+ORDER error
+defactor :  [68, 66, 65, 67]
+pair :  (65, 67)
+ORDER error
+False [68, 65, 66, 65, 67] ORDER ERROR
+
+Start
+[98, 98, 96, 93, 87, 84, 84]
+me
+(93, 87)
+GAP error
+False [98, 98, 96, 93, 87, 84, 84] GAP ERROR
+
+Start
+[77, 77, 80, 77, 84]
+me
+pair :  (80, 77)
+ORDER error
+False [77, 77, 80, 77, 84] ORDER ERROR
+
+Start
+[88, 84, 83, 82, 83, 81, 76]
+(88, 84)
+GAP error
+[88, 83, 82, 83, 81, 76]
+(88, 83)
+GAP error
+False [88, 84, 83, 82, 83, 81, 76] GAP ERROR
+
+Start
+[54, 52, 53, 53, 54, 58]
+pair :  (52, 53)
+ORDER error
+[54, 52, 53, 54, 58]
+pair :  (52, 53)
+ORDER error
+test out : (False, 'ORDER ERROR')
+pair :  (52, 53)
+ORDER error
+defactor :  [54, 53, 53, 54, 58]
+pair :  (53, 53)
+ORDER error
+False [54, 52, 53, 53, 54, 58] ORDER ERROR
+
+Start
+[34, 41, 44, 47, 50, 49, 49]
+(34, 41)
+GAP error
+[34, 44, 47, 50, 49, 49]
+(34, 44)
+GAP error
+False [34, 41, 44, 47, 50, 49, 49] GAP ERROR
+
+Start
+[51, 55, 58, 57, 59, 56]
+(51, 55)
+GAP error
+[51, 58, 57, 59, 56]
+(51, 58)
+GAP error
+False [51, 55, 58, 57, 59, 56] GAP ERROR
+
+Start
+[59, 53, 56, 53, 50, 46]
+(59, 53)
+GAP error
+[59, 56, 53, 50, 46]
+(50, 46)
+GAP error
+False [59, 53, 56, 53, 50, 46] GAP ERROR
+
+Start
+[39, 43, 44, 44, 45, 45]
+(39, 43)
+GAP error
+[39, 44, 44, 45, 45]
+(39, 44)
+GAP error
+False [39, 43, 44, 44, 45, 45] GAP ERROR
+
+Start
+[84, 84, 85, 87, 88, 94, 96, 94]
+me
+(88, 94)
+GAP error
+False [84, 84, 85, 87, 88, 94, 96, 94] GAP ERROR
+
+Start
+[28, 24, 23, 21, 18, 16, 14]
+(28, 24)
+GAP error
+[28, 23, 21, 18, 16, 14]
+(28, 23)
+GAP error
+False [28, 24, 23, 21, 18, 16, 14] GAP ERROR
+
+Start
+[52, 49, 46, 43, 41, 38, 34, 30]
+(38, 34)
+GAP error
+[52, 49, 46, 43, 41, 38, 30]
+(38, 30)
+GAP error
+False [52, 49, 46, 43, 41, 38, 34, 30] GAP ERROR
+
+Start
+[45, 51, 53, 52, 55, 62]
+(45, 51)
+GAP error
+[45, 53, 52, 55, 62]
+(45, 53)
+GAP error
+False [45, 51, 53, 52, 55, 62] GAP ERROR
+
+Start
+[86, 82, 81, 78, 74, 72, 70, 71]
+(86, 82)
+GAP error
+[86, 81, 78, 74, 72, 70, 71]
+(86, 81)
+GAP error
+False [86, 82, 81, 78, 74, 72, 70, 71] GAP ERROR
+
+Start
+[63, 67, 70, 72, 69, 71, 71]
+(63, 67)
+GAP error
+[63, 70, 72, 69, 71, 71]
+(63, 70)
+GAP error
+False [63, 67, 70, 72, 69, 71, 71] GAP ERROR
+
+Start
+[28, 24, 27, 24, 21, 22]
+(28, 24)
+GAP error
+[28, 27, 24, 21, 22]
+pair :  (21, 22)
+ORDER error
+False [28, 24, 27, 24, 21, 22] ORDER ERROR
+
+Start
+[39, 43, 44, 46, 48, 48, 51, 58]
+(39, 43)
+GAP error
+[39, 44, 46, 48, 48, 51, 58]
+(39, 44)
+GAP error
+False [39, 43, 44, 46, 48, 48, 51, 58] GAP ERROR
+
+Start
+[11, 11, 13, 12, 11, 10, 8, 4]
+me
+pair :  (13, 12)
+ORDER error
+False [11, 11, 13, 12, 11, 10, 8, 4] ORDER ERROR
+
+Start
+[91, 88, 87, 85, 82, 80, 80, 73]
+pair :  (80, 80)
+ORDER error
+[91, 88, 87, 85, 82, 80, 73]
+(80, 73)
+GAP error
+test out : (False, 'GAP ERROR')
+(80, 73)
+GAP error
+defactor :  [91, 88, 87, 85, 82, 80, 73]
+(80, 73)
+GAP error
+False [91, 88, 87, 85, 82, 80, 80, 73] GAP ERROR
+
+Start
+[56, 55, 58, 61, 64, 66, 70, 72]
+pair :  (55, 58)
+ORDER error
+[56, 55, 61, 64, 66, 70, 72]
+pair :  (55, 61)
+ORDER error
+test out : (False, 'ORDER ERROR')
+pair :  (55, 61)
+ORDER error
+defactor :  [56, 58, 61, 64, 66, 70, 72]
+(66, 70)
+GAP error
+False [56, 55, 58, 61, 64, 66, 70, 72] GAP ERROR
+
+Start
+[45, 40, 43, 41, 38, 37, 34, 34]
+(45, 40)
+GAP error
+[45, 43, 41, 38, 37, 34, 34]
+pair :  (34, 34)
+ORDER error
+False [45, 40, 43, 41, 38, 37, 34, 34] ORDER ERROR
+
+Start
+[23, 20, 19, 17, 15, 12, 10, 7]
+
+Start
+[82, 83, 86, 87, 90, 91]
+
+Start
+[60, 57, 55, 53, 51]
+
+Start
+[27, 25, 22, 21, 19, 17, 15, 14]
+
+Start
+[46, 49, 52, 54, 55, 58, 59, 60]
+
+Start
+[70, 68, 65, 63, 60, 59]
+
+Start
+[20, 17, 15, 14, 13]
+
+Start
+[23, 24, 26, 29, 32, 34, 37]
+
+Start
+[88, 90, 91, 93, 95]
+
+Start
+[69, 70, 71, 73, 76, 77, 78, 80]
+
+Start
+[17, 20, 22, 24, 27, 29, 30, 33]
+
+Start
+[29, 28, 27, 25, 24, 22, 19, 16]
+
+Start
+[67, 65, 62, 59, 57]
+
+Start
+[74, 71, 70, 68, 67, 66, 63]
+
+Start
+[86, 85, 84, 82, 81]
+
+Start
+[57, 59, 61, 63, 66, 67, 68, 70]
+
+Start
+[67, 68, 71, 74, 76]
+
+Start
+[98, 95, 93, 91, 88]
+
+Start
+[42, 40, 37, 35, 33, 31, 30, 29]
+
+Start
+[70, 71, 72, 74, 77, 78, 81]
+
+Start
+[77, 78, 81, 84, 87, 89, 90]
+
+Start
+[84, 82, 81, 78, 76]
+
+Start
+[25, 27, 30, 31, 32, 33, 36, 38]
+
+Start
+[57, 59, 62, 63, 64, 65, 68]
+
+Start
+[60, 58, 55, 53, 52, 50, 49]
+
+Start
+[22, 21, 20, 17, 15, 14, 11]
+
+Start
+[40, 39, 37, 34, 32]
+
+Start
+[24, 27, 28, 29, 32, 33, 34, 35]
+
+Start
+[70, 71, 74, 76, 78]
+
+Start
+[13, 10, 8, 7, 6]
+
+Start
+[71, 69, 67, 64, 62]
+
+Start
+[12, 11, 9, 8, 6, 5, 4]
+
+Start
+[93, 92, 89, 86, 84, 83, 82]
+
+Start
+[42, 44, 45, 48, 51]
+
+Start
+[73, 75, 78, 80, 83, 84, 87, 89]
+
+Start
+[32, 31, 29, 27, 26]
+
+Start
+[37, 38, 39, 42, 44, 47]
+
+Start
+[11, 13, 15, 17, 19, 22, 25, 26]
+
+Start
+[40, 38, 36, 33, 31, 30]
+
+Start
+[5, 6, 9, 12, 15, 18, 20, 21]
+
+Start
+[49, 46, 43, 40, 38, 36]
+
+Start
+[89, 91, 92, 94, 95]
+
+Start
+[60, 57, 56, 53, 52, 51, 48]
+
+Start
+[30, 31, 32, 34, 37, 40]
+
+Start
+[39, 37, 35, 33, 32]
+
+Start
+[68, 66, 64, 63, 62, 61, 59, 57]
+
+Start
+[75, 78, 80, 83, 84, 85]
+
+Start
+[29, 26, 24, 21, 18]
+
+Start
+[64, 65, 66, 67, 70, 72, 75, 76]
+
+Start
+[73, 74, 77, 80, 82, 85]
+
+Start
+[59, 62, 63, 66, 69, 70, 71]
+
+Start
+[96, 93, 90, 89, 86, 84]
+
+Start
+[44, 42, 39, 38, 35]
+
+Start
+[8, 11, 12, 13, 14, 15]
+
+Start
+[87, 89, 91, 92, 94, 95, 96]
+
+Start
+[83, 85, 87, 89, 90, 91, 93]
+
+Start
+[2, 4, 6, 8, 10, 11, 12]
+
+Start
+[81, 79, 77, 75, 72, 70, 69]
+
+Start
+[42, 45, 48, 49, 52, 53, 56]
+
+Start
+[8, 10, 13, 14, 17, 20]
+
+Start
+[38, 39, 41, 42, 43, 44, 46, 48]
+
+Start
+[98, 96, 95, 93, 91, 90, 87, 84]
+
+Start
+[30, 27, 25, 24, 23, 22, 21]
+
+Start
+[47, 44, 41, 39, 37]
+
+Start
+[78, 79, 81, 82, 85, 87, 88, 89]
+
+Start
+[72, 73, 75, 76, 79, 80, 82, 84]
+
+Start
+[48, 47, 46, 44, 41, 40, 39, 36]
+
+Start
+[1, 2, 3, 6, 8, 10, 11]
+
+Start
+[70, 73, 74, 75, 78, 79, 81, 84]
+
+Start
+[41, 38, 37, 36, 35, 32]
+
+Start
+[48, 45, 42, 39, 38, 37, 35, 32]
+
+Start
+[39, 38, 35, 34, 32]
+
+Start
+[67, 70, 72, 74, 77, 79, 82, 84]
+
+Start
+[29, 28, 25, 24, 21, 19, 17, 14]
+
+Start
+[67, 70, 73, 75, 77, 80, 82, 85]
+
+Start
+[24, 21, 20, 18, 17, 15]
+
+Start
+[67, 70, 71, 74, 75, 78, 81, 84]
+
+Start
+[37, 40, 42, 45, 48, 50, 51]
+
+Start
+[76, 75, 73, 70, 67, 66, 64]
+
+Start
+[88, 89, 91, 93, 94, 96]
+
+Start
+[70, 67, 64, 62, 59, 58]
+
+Start
+[3, 4, 7, 10, 11, 13, 16]
+
+Start
+[79, 77, 75, 73, 71, 69, 66, 65]
+
+Start
+[39, 37, 36, 35, 34]
+
+Start
+[57, 58, 60, 61, 64, 67]
+
+Start
+[82, 84, 87, 90, 93, 96, 97]
+
+Start
+[25, 28, 29, 31, 34, 35, 38]
+
+Start
+[56, 57, 59, 60, 62, 63, 66]
+
+Start
+[78, 77, 74, 73, 70, 69, 67]
+
+Start
+[83, 81, 78, 77, 76, 73, 70, 69]
+
+Start
+[62, 65, 68, 70, 72, 75]
+
+Start
+[70, 68, 66, 64, 63, 62, 60, 57]
+
+Start
+[74, 77, 79, 80, 82]
+
+Start
+[11, 13, 16, 19, 20]
+
+Start
+[44, 43, 42, 40, 37, 35, 33, 30]
+
+Start
+[6, 8, 9, 10, 12]
+
+Start
+[28, 31, 32, 35, 37, 40]
+
+Start
+[34, 36, 39, 42, 44, 47, 49, 52]
+
+Start
+[96, 95, 94, 93, 91]
+
+Start
+[92, 91, 90, 87, 86, 84]
+
+Start
+[72, 69, 68, 65, 63, 61, 59, 56]
+
+Start
+[60, 62, 63, 65, 66, 68, 71, 74]
+
+Start
+[70, 72, 73, 76, 77, 79, 82]
+
+Start
+[73, 70, 67, 64, 61]
+
+Start
+[6, 7, 8, 11, 12]
+
+Start
+[81, 83, 84, 87, 89, 91, 94]
+
+Start
+[18, 16, 14, 12, 10, 7, 6, 3]
+
+Start
+[48, 49, 51, 53, 54, 55, 58]
+
+Start
+[8, 6, 4, 3, 1]
+
+Start
+[34, 33, 32, 29, 27]
+
+Start
+[38, 39, 42, 45, 47, 50, 53, 56]
+
+Start
+[67, 69, 71, 72, 75]
+
+Start
+[44, 45, 47, 48, 51, 53, 54]
+
+Start
+[32, 29, 26, 23, 20, 18]
+
+Start
+[40, 38, 37, 34, 33, 30]
+
+Start
+[69, 67, 66, 63, 60, 57]
+
+Start
+[72, 69, 68, 66, 65, 64]
+
+Start
+[27, 28, 31, 33, 35, 37, 40, 42]
+
+Start
+[71, 72, 74, 76, 78]
+
+Start
+[36, 38, 40, 41, 43, 46]
+
+Start
+[24, 26, 28, 29, 30, 32, 35, 36]
+
+Start
+[36, 33, 30, 29, 28, 26, 25]
+
+Start
+[72, 74, 76, 79, 81, 84, 86, 89]
+
+Start
+[80, 79, 76, 73, 70, 69]
+
+Start
+[95, 92, 91, 89, 86, 84, 83, 81]
+
+Start
+[83, 81, 78, 77, 74, 71, 68, 66]
+
+Start
+[85, 88, 89, 92, 95, 96, 99]
+
+Start
+[6, 8, 9, 11, 12, 15, 17, 18]
+
+Start
+[72, 70, 67, 64, 62, 60]
+
+Start
+[90, 92, 93, 96, 99]
+
+Start
+[19, 16, 14, 11, 9]
+
+Start
+[90, 89, 87, 85, 83]
+
+Start
+[60, 62, 64, 66, 69, 70, 72, 74]
+
+Start
+[1, 4, 5, 8, 11, 14, 17, 19]
+
+Start
+[54, 57, 60, 61, 62]
+
+Start
+[64, 67, 68, 71, 72, 74, 77, 79]
+
+Start
+[46, 43, 40, 38, 36, 35, 32]
+
+Start
+[40, 39, 36, 33, 31, 28, 27]
+
+Start
+[54, 51, 49, 48, 46, 44, 41, 39]
+
+Start
+[42, 44, 46, 47, 50]
+
+Start
+[76, 75, 74, 72, 69, 67, 64]
+
+Start
+[34, 32, 29, 26, 25, 22]
+
+Start
+[8, 11, 13, 15, 18, 20]
+
+Start
+[69, 67, 64, 61, 59]
+
+Start
+[23, 22, 19, 17, 15, 14]
+
+Start
+[57, 55, 53, 50, 48, 45, 42]
+
+Start
+[8, 10, 11, 13, 16, 17, 19, 21]
+
+Start
+[57, 56, 53, 52, 49]
+
+Start
+[52, 49, 46, 43, 41, 38]
+
+Start
+[24, 21, 18, 15, 13, 11]
+
+Start
+[65, 67, 70, 71, 74, 76, 79]
+
+Start
+[40, 41, 44, 47, 48, 50]
+
+Start
+[31, 33, 36, 39, 41]
+
+Start
+[42, 40, 39, 37, 36, 34, 32, 31]
+
+Start
+[50, 49, 46, 44, 42, 41, 40]
+
+Start
+[96, 93, 91, 89, 86, 84, 81, 79]
+
+Start
+[12, 15, 16, 18, 21, 24, 27, 28]
+
+Start
+[29, 27, 26, 25, 22, 20, 19, 17]
+
+Start
+[67, 65, 64, 62, 60, 58, 57]
+
+Start
+[28, 29, 30, 33, 34, 37]
+
+Start
+[93, 91, 88, 87, 85, 84, 82, 79]
+
+Start
+[35, 36, 37, 40, 41, 42, 44, 46]
+
+Start
+[86, 87, 88, 90, 92]
+
+Start
+[86, 84, 81, 80, 77, 76, 74, 72]
+
+Start
+[34, 33, 30, 29, 26]
+
+Start
+[65, 66, 69, 70, 71, 74]
+
+Start
+[26, 27, 30, 33, 34, 36, 39]
+
+Start
+[9, 8, 5, 4, 3]
+
+Start
+[75, 78, 79, 82, 83, 84, 86, 87]
+
+Start
+[98, 96, 95, 93, 91, 88, 86, 83]
+
+Start
+[46, 47, 48, 49, 52, 53, 54]
+
+Start
+[69, 68, 65, 64, 61, 58]
+
+Start
+[47, 46, 43, 42, 39]
+
+Start
+[59, 62, 65, 66, 68, 69, 70, 73]
+
+Start
+[13, 12, 9, 7, 6, 4, 1]
+
+Start
+[52, 51, 49, 48, 45, 43]
+
+Start
+[17, 19, 22, 24, 27, 30]
+
+Start
+[49, 50, 52, 54, 57, 58, 59, 62]
+
+Start
+[92, 90, 88, 86, 84, 81]
+
+Start
+[60, 62, 64, 67, 69, 71, 72, 74]
+
+Start
+[45, 46, 47, 49, 52, 54, 56, 57]
+
+Start
+[59, 58, 57, 54, 53, 52]
+
+Start
+[76, 78, 79, 82, 85]
+
+Start
+[56, 59, 60, 63, 64, 67]
+
+Start
+[89, 86, 85, 83, 81, 79]
+
+Start
+[38, 39, 42, 44, 46]
+
+Start
+[70, 67, 64, 62, 61, 58]
+
+Start
+[20, 21, 23, 26, 29, 30]
+
+Start
+[89, 86, 85, 83, 82, 79, 78, 76]
+
+Start
+[69, 72, 75, 76, 77, 80, 81, 83]
+
+Start
+[47, 48, 50, 53, 54]
+
+Start
+[99, 96, 94, 93, 90]
+
+Start
+[93, 90, 88, 86, 84, 83]
+
+Start
+[59, 58, 55, 53, 52]
+
+Start
+[30, 29, 28, 25, 24, 22]
+
+Start
+[43, 41, 40, 37, 34, 32, 29]
+
+Start
+[95, 92, 90, 89, 88, 86, 84]
+
+Start
+[14, 12, 10, 8, 5, 3]
+
+Start
+[77, 74, 73, 70, 67, 66]
+
+Start
+[74, 77, 79, 82, 84, 86, 87]
+
+Start
+[35, 33, 31, 30, 29, 26, 24]
+
+Start
+[96, 94, 92, 89, 88, 85, 84]
+
+Start
+[62, 61, 59, 57, 56, 55, 54, 51]
+
+Start
+[16, 13, 11, 8, 7, 6, 5, 4]
+
+Start
+[63, 65, 67, 69, 71, 74, 77, 79]
+
+Start
+[9, 8, 6, 5, 3, 2]
+
+Start
+[86, 88, 91, 92, 94, 96]
+
+Start
+[1, 2, 5, 7, 9, 11, 13, 16]
+
+Start
+[37, 38, 39, 42, 45, 47]
+
+Start
+[60, 61, 64, 67, 70, 73, 74]
+
+Start
+[31, 28, 26, 25, 24]
+
+Start
+[24, 21, 19, 17, 14]
+
+Start
+[75, 74, 72, 70, 68]
+
+Start
+[53, 54, 57, 58, 61, 64, 67, 69]
+
+Start
+[64, 61, 58, 57, 56]
+
+Start
+[77, 76, 74, 72, 70, 67]
+
+Start
+[62, 61, 60, 59, 58]
+
+Start
+[62, 64, 66, 67, 70, 73, 76]
+
+Start
+[5, 8, 10, 11, 14, 17]
+
+Start
+[41, 43, 44, 46, 47, 49, 52]
+
+Start
+[4, 7, 8, 10, 11, 12, 14]
+
+Start
+[59, 56, 53, 52, 49]
+
+Start
+[47, 46, 43, 40, 38, 37, 34, 31]
+
+Start
+[15, 12, 9, 7, 6, 3, 1]
+
+Start
+[51, 54, 56, 59, 61, 62]
+
+Start
+[68, 70, 73, 75, 78, 80, 83]
+
+Start
+[41, 42, 45, 48, 51, 54, 55, 57]
+
+Start
+[25, 26, 29, 31, 33, 36, 38, 41]
+
+Start
+[70, 67, 64, 63, 60, 59, 57, 54]
+
+Start
+[91, 88, 86, 83, 82]
+
+Start
+[41, 42, 44, 47, 49]
+
+Start
+[42, 40, 38, 36, 34, 32, 31, 30]
+
+Start
+[2, 5, 7, 10, 11]
+
+Start
+[87, 88, 90, 91, 93, 96, 98, 99]
+
+Start
+[3, 4, 6, 7, 9, 10, 11, 12]
+
+Start
+[70, 72, 75, 77, 80, 81, 84]
+
+Start
+[28, 31, 32, 33, 34, 36, 39]
+
+Start
+[16, 19, 20, 21, 24, 27]
+
+Start
+[58, 59, 60, 63, 66, 69, 70]
+
+Start
+[67, 65, 63, 62, 61, 58, 57, 55]
+
+Start
+[1, 2, 5, 7, 8, 10, 12]
+
+Start
+[24, 22, 20, 19, 18, 15, 14]
+
+Start
+[23, 25, 28, 31, 33, 36]
+
+Start
+[14, 16, 19, 21, 23]
+
+Start
+[97, 94, 91, 88, 86, 84, 81, 78]
+
+Start
+[97, 95, 92, 91, 90, 87, 84]
+
+Start
+[5, 7, 8, 11, 12, 14, 16, 18]
+
+Start
+[7, 10, 13, 14, 17, 19]
+
+Start
+[87, 86, 83, 81, 79, 76, 74, 71]
+
+Start
+[25, 24, 22, 20, 17]
+
+Start
+[57, 54, 51, 49, 47]
+
+Start
+[90, 92, 95, 98, 99]
+
+Start
+[20, 22, 23, 26, 28, 30, 31, 33]
+
+Start
+[63, 64, 65, 68, 69, 72, 74]
+
+Start
+[7, 9, 11, 13, 14]
+
+Start
+[40, 41, 44, 45, 47, 48, 49]
+
+Start
+[19, 22, 23, 24, 26, 28, 29]
+
+Start
+[63, 61, 60, 57, 54, 53, 52]
+
+Start
+[14, 13, 11, 9, 8]
+
+Start
+[55, 52, 49, 48, 47, 44, 43, 41]
+
+Start
+[83, 80, 77, 76, 73, 70, 67]
+
+Start
+[20, 22, 23, 25, 28, 30]
+
+Start
+[71, 74, 76, 77, 79]
+
+Start
+[27, 24, 23, 22, 19, 16]
+
+Start
+[26, 25, 23, 21, 19, 18, 17]
+
+Start
+[50, 47, 45, 42, 41, 39, 37, 35]
+
+Start
+[45, 44, 41, 38, 35, 32, 30]
+
+Start
+[63, 62, 60, 57, 56, 55, 54]
+
+Start
+[5, 6, 8, 10, 11, 13, 16]
+
+Start
+[59, 62, 63, 64, 66, 68, 71, 73]
+
+Start
+[30, 29, 27, 25, 23, 21]
+
+Start
+[89, 88, 87, 86, 83]
+
+Start
+[79, 77, 75, 73, 72, 70]
+
+Start
+[81, 82, 83, 85, 87, 90]
+
+Start
+[27, 30, 33, 34, 37, 39]
+
+Start
+[32, 30, 28, 25, 23, 20, 17]
+
+Start
+[28, 26, 23, 21, 20, 19, 16]
+
+Start
+[1, 2, 4, 5, 6]
+
+Start
+[3, 6, 9, 12, 15, 17, 18, 19]
+
+Start
+[82, 84, 86, 87, 90]
+
+Start
+[17, 14, 13, 11, 10, 7]
+
+Start
+[55, 57, 58, 60, 63, 65, 67]
+
+Start
+[13, 14, 17, 19, 21, 23]
+
+Start
+[58, 61, 63, 64, 65, 68, 70]
+
+Start
+[82, 85, 87, 90, 93]
+
+Start
+[32, 31, 30, 28, 27, 24, 23]
+
+Start
+[46, 49, 51, 54, 56, 58, 60]
+
+Start
+[11, 9, 8, 7, 4, 2]
+
+Start
+[14, 12, 11, 8, 6, 4, 1]
+
+Start
+[48, 45, 43, 40, 38, 37, 36, 33]
+
+Start
+[72, 69, 67, 64, 62, 60, 58]
+
+Start
+[7, 8, 10, 11, 14, 15, 17]
+
+Start
+[25, 22, 20, 17, 14, 12, 9]
+
+Start
+[37, 39, 42, 44, 46, 49, 52, 55]
+
+Start
+[42, 44, 46, 48, 51, 53]
+
+Start
+[33, 31, 29, 28, 25, 23]
+
+Start
+[87, 88, 91, 92, 94, 97, 99]
+
+Start
+[79, 76, 74, 73, 70]
+
+Start
+[25, 27, 28, 30, 31, 34]
+
+Start
+[45, 42, 39, 36, 34, 33]
+
+Start
+[93, 92, 90, 88, 85]
+
+Start
+[16, 18, 19, 22, 24, 25, 26, 29]
+
+Start
+[63, 65, 67, 68, 70]
+
+Start
+[18, 16, 14, 11, 9]
+
+Start
+[70, 73, 75, 78, 80, 83, 86, 87]
+
+Start
+[44, 46, 48, 51, 54]
+
+Start
+[10, 8, 6, 3, 1]
+
+Start
+[81, 82, 84, 86, 87, 90]
+
+Start
+[73, 72, 69, 66, 64, 61, 59, 57]
+
+Start
+[62, 63, 65, 66, 69, 72, 75]
+
+Start
+[13, 15, 16, 18, 21]
+
+Start
+[20, 21, 24, 27, 28, 30, 31]
+
+Start
+[81, 79, 77, 75, 72, 71, 68, 66]
+
+Start
+[53, 50, 48, 45, 44]
+
+Start
+[53, 55, 56, 58, 59, 62, 64, 65]
+
+Start
+[90, 89, 86, 84, 83, 80, 79]
+
+Start
+[78, 77, 74, 73, 72, 70]
+
+Start
+[73, 75, 76, 79, 81, 82, 83, 86]
+
+Start
+[47, 49, 50, 53, 56, 57, 59]
+
+Start
+[68, 67, 66, 63, 61, 59, 56]
+
+Start
+[6, 7, 9, 11, 12, 13, 14, 15]
+
+Start
+[88, 87, 86, 83, 81, 78]
+
+Start
+[21, 19, 16, 14, 12, 9]
+
+Start
+[17, 14, 13, 10, 8, 7, 6, 4]
+
+Start
+[13, 15, 18, 21, 23, 25, 28]
+
+Start
+[71, 69, 67, 64, 63, 62, 61, 60]
+
+Start
+[37, 38, 40, 41, 43, 45]
+
+Start
+[58, 56, 55, 54, 52, 50, 48]
+
+Start
+[19, 20, 23, 24, 26, 29, 32, 33]
+
+Start
+[29, 30, 31, 34, 37, 40]
+
+Start
+[47, 46, 43, 40, 38, 35]
+
+Start
+[73, 72, 70, 68, 67]
+
+Start
+[57, 59, 62, 65, 67, 69, 71, 73]
+
+Start
+[57, 59, 60, 61, 64]
+
+Start
+[39, 37, 34, 32, 30, 27, 26, 25]
+
+Start
+[52, 54, 55, 57, 59, 61, 62]
+
+Start
+[10, 12, 14, 16, 17, 18, 20, 21]
+
+Start
+[41, 44, 47, 50, 53, 55, 56]
+
+Start
+[2, 4, 6, 9, 11, 12, 13, 15]
+
+Start
+[52, 55, 58, 59, 60]
+
+Start
+[63, 60, 59, 57, 55, 53]
+
+Start
+[3, 6, 8, 11, 12]
+
+Start
+[51, 53, 56, 59, 62, 63]
+
+Start
+[49, 46, 45, 44, 42]
+
+Start
+[46, 48, 50, 53, 56, 59]
+
+Start
+[78, 81, 82, 84, 86, 89, 91]
+
+Start
+[72, 69, 68, 66, 65, 63]
+
+Start
+[51, 53, 55, 58, 60, 63, 66, 67]
+
+Start
+[35, 34, 32, 29, 28, 26]
+
+Start
+[29, 32, 35, 38, 40, 41, 44]
+
+Start
+[31, 33, 36, 37, 39, 42]
+
+Start
+[17, 16, 13, 10, 8]
+
+Start
+[97, 96, 95, 92, 89]
+
+Start
+[77, 75, 72, 69, 67]
+
+Start
+[19, 17, 15, 13, 10, 8]
+
+Start
+[80, 83, 84, 87, 90]
+
+Start
+[60, 63, 65, 66, 69, 70, 71, 72]
+
+Start
+[81, 84, 87, 90, 93, 96, 99]
+
+Start
+[73, 76, 79, 82, 84, 86]
+
+Start
+[12, 15, 18, 19, 22, 25]
+
+Start
+[57, 60, 61, 64, 65, 68]
+
+Start
+[55, 53, 52, 49, 48, 45]
+
+Start
+[18, 16, 15, 12, 10, 7, 5, 3]
+
+Start
+[64, 62, 59, 57, 56]
+
+Start
+[35, 32, 31, 29, 26, 23, 22]
+
+Start
+[43, 45, 47, 48, 51, 54, 56, 59]
+
+Start
+[67, 69, 70, 73, 76, 79, 80]
+
+Start
+[19, 16, 14, 13, 12, 9, 7]
+
+Start
+[60, 62, 63, 64, 66, 68]
+
+Start
+[87, 86, 85, 84, 83, 81, 80, 78]
+
+Start
+[32, 29, 27, 24, 22, 21]
+
+Start
+[38, 41, 42, 43, 45, 48]
+
+Start
+[1, 3, 4, 7, 9]
+
+Start
+[74, 71, 69, 66, 65, 63, 60, 57]
+
+Start
+[94, 92, 89, 87, 84]
+
+Start
+[40, 43, 45, 47, 49, 51]
+
+Start
+[9, 12, 13, 14, 17, 20, 23, 24]
+
+Start
+[81, 78, 76, 74, 73, 72]
+
+Start
+[17, 14, 11, 8, 6]
+
+Start
+[13, 16, 19, 20, 22, 25]
+
+Start
+[38, 36, 35, 33, 30]
+
+Start
+[84, 82, 79, 76, 74]
+
+Start
+[83, 80, 79, 76, 75, 73, 71, 70]
+
+Start
+[74, 75, 78, 79, 81, 82, 84, 87]
+
+Start
+[37, 40, 42, 45, 48, 49, 52]
+
+Start
+[72, 73, 74, 76, 79, 81, 82]
+
+Start
+[7, 10, 12, 14, 16, 19, 21]
+
+Start
+[89, 86, 83, 80, 77, 76, 73, 72]
+
+Start
+[74, 76, 78, 79, 81, 83, 85]
+
+Start
+[82, 84, 87, 89, 92, 94, 95, 97]
+
+Start
+[55, 53, 51, 50, 49, 47]
+
+Start
+[62, 61, 59, 56, 55]
+
+Start
+[46, 49, 51, 53, 54, 55, 58]
+
+Start
+[87, 85, 84, 81, 78, 75, 72, 71]
+
+Start
+[12, 15, 18, 21, 24, 25]
+
+Start
+[19, 21, 22, 25, 26, 28, 30]
+
+Start
+[85, 87, 89, 90, 93, 94, 96]
+
+Start
+[14, 12, 11, 10, 8]
+
+Start
+[8, 6, 5, 4, 1]
+
+Start
+[56, 53, 51, 50, 47]
+
+Start
+[11, 12, 15, 17, 19]
+
+Start
+[81, 82, 83, 84, 87]
+
+Start
+[66, 69, 71, 72, 73, 75, 76, 79]
+
+Start
+[95, 94, 91, 88, 87, 84]
+
+Start
+[13, 11, 9, 7, 5, 4]
+
+Start
+[93, 92, 89, 88, 85, 83]
+
+Start
+[61, 62, 63, 66, 69]
+
+Start
+[85, 82, 79, 77, 74, 73]
+
+Start
+[39, 36, 33, 32, 29]
+
+Start
+[60, 62, 64, 66, 69, 70]
+
+Start
+[78, 76, 73, 72, 71, 68, 65, 62]
+
+Start
+[14, 11, 10, 8, 6, 4]
+
+Start
+[69, 72, 74, 75, 76, 77, 79, 81]
+
+Start
+[96, 94, 92, 90, 89, 87, 84, 83]
+
+Start
+[65, 66, 68, 69, 70, 71]
+
+Start
+[41, 42, 45, 47, 49]
+
+Start
+[5, 8, 9, 10, 13]
+
+Start
+[75, 78, 81, 84, 85, 88]
+
+Start
+[36, 35, 34, 32, 31, 30, 29, 26]
+
+Start
+[18, 21, 24, 25, 28]
+
+Start
+[75, 73, 71, 68, 66, 63]
+
+Start
+[98, 95, 92, 90, 89, 88, 86]
+
+Start
+[69, 72, 73, 74, 76, 78, 81]
+
+Start
+[90, 91, 94, 95, 96, 99]
+
+Start
+[67, 70, 71, 72, 73, 76]
+
+Start
+[64, 61, 60, 57, 54, 51, 49]
+
+Start
+[1, 3, 4, 6, 7, 9, 10]
+
+Start
+[16, 17, 18, 20, 23, 25]
+
+Start
+[33, 34, 37, 40, 42, 44]
+
+Start
+[73, 75, 78, 80, 81, 82, 84, 86]
+
+Start
+[17, 14, 11, 10, 8, 6, 3]
+
+Start
+[86, 84, 81, 80, 78, 76, 74]
+
+Start
+[74, 76, 78, 80, 83, 84, 86]
+
+Start
+[60, 57, 54, 51, 50, 47, 44, 41]
+
+Start
+[11, 13, 15, 18, 19, 21, 22]
+
+Start
+[42, 43, 44, 47, 50]
+
+Start
+[26, 23, 21, 18, 16, 14]
+
+Start
+[48, 47, 46, 44, 41, 40]
+
+Start
+[32, 30, 27, 25, 24]
+
+Start
+[85, 87, 88, 89, 92, 93, 94]
+
+Start
+[76, 77, 79, 80, 81, 84, 86]
+
+Start
+[68, 70, 73, 74, 77, 78]
+
+Start
+[81, 79, 78, 76, 74, 72, 70]
+
+Start
+[78, 81, 84, 86, 89, 92]
+
+Start
+[63, 62, 59, 57, 54, 53, 51, 48]
+
+Start
+[35, 33, 30, 28, 27, 25, 22, 19]
+
+Start
+[77, 80, 81, 83, 86, 88]
+
+Start
+[88, 91, 92, 95, 96]
+
+Start
+[52, 53, 54, 56, 58, 59]
+
+Start
+[71, 73, 76, 77, 79, 82, 85]
+
+Start
+[50, 51, 54, 57, 60, 61]
+
+Start
+[51, 48, 47, 46, 43]
+
+Start
+[13, 12, 11, 8, 5, 3]
+
+Start
+[86, 87, 90, 91, 92]
+
+Start
+[72, 75, 76, 77, 78]
+
+Start
+[75, 74, 72, 70, 69, 68, 66, 63]
+
+Start
+[24, 25, 26, 27, 28]
+
+Start
+[71, 69, 67, 65, 62]
+
+Start
+[23, 25, 27, 29, 31, 33, 34]
+
+Start
+[86, 83, 80, 79, 76, 74, 71]
+
+Start
+[88, 87, 85, 82, 79, 78, 75]
+
+Start
+[56, 59, 61, 63, 66, 69]
+
+Start
+[59, 61, 64, 67, 69, 72]
+
+Start
+[65, 62, 60, 59, 57]
+
+Start
+[37, 40, 41, 44, 47, 50, 52]
+
+Start
+[59, 58, 56, 54, 53]
+
+Start
+[54, 52, 50, 48, 47, 46, 44, 42]
+
+Start
+[37, 39, 40, 43, 46, 48, 50, 52]
+
+Start
+[93, 92, 90, 89, 87, 84, 81]
+
+Start
+[37, 39, 42, 43, 46, 47, 50]
+
+Start
+[66, 65, 62, 61, 60, 59, 57]
+
+Start
+[96, 95, 94, 92, 90, 89]
+
+Start
+[69, 68, 66, 63, 61, 58, 55]
+
+Start
+[28, 26, 23, 21, 19, 18, 17, 14]
+
+Start
+[66, 67, 70, 71, 72]
+
+Start
+[13, 12, 11, 8, 5, 3, 1]
+
+Start
+[34, 31, 30, 27, 25]
+
+Start
+[86, 89, 91, 93, 96, 97]
+
+Start
+[5, 8, 11, 12, 13]
+
+Start
+[45, 42, 39, 38, 37, 36]
+
+Start
+[76, 78, 79, 81, 84, 86, 89, 91]
+
+Start
+[80, 77, 74, 71, 70, 67, 64]
+
+Start
+[30, 32, 35, 37, 38]
+
+Start
+[31, 29, 28, 26, 23, 20]
+
+Start
+[40, 38, 37, 36, 34, 32]
+
+Start
+[32, 31, 30, 29, 27, 24]
+
+Start
+[87, 86, 85, 82, 79, 76]
+
+Start
+[35, 36, 37, 39, 42, 45]
+
+Start
+[18, 19, 20, 22, 23]
+
+Start
+[73, 70, 67, 65, 63]
+
+Start
+[76, 79, 80, 83, 84, 87, 90]
+
+Start
+[61, 58, 55, 53, 51, 49]
+
+Start
+[20, 21, 24, 26, 29, 30, 32, 34]
+
+Start
+[30, 32, 34, 36, 38]
+
+Start
+[31, 33, 35, 36, 37, 40, 41]
+
+Start
+[66, 64, 62, 61, 60, 58]
+
+Start
+[3, 6, 9, 10, 12]
+
+Start
+[96, 95, 94, 93, 90, 89, 86, 83]
+
+Start
+[34, 31, 29, 27, 25, 24, 23]
+
+Start
+[32, 29, 28, 25, 22, 21, 19, 18]
+
+Start
+[66, 63, 60, 57, 56, 54]
+
+Start
+[39, 36, 34, 33, 30, 27, 25, 23]
+
+Start
+[28, 25, 24, 22, 19, 18, 17]
+
+Start
+[69, 72, 75, 76, 79, 82, 85, 88]
+
+Start
+[27, 26, 24, 23, 22, 21]
+
+Start
+[17, 18, 21, 23, 25, 27]
+
+Start
+[33, 35, 36, 39, 42, 45, 48]
+
+Start
+[36, 37, 40, 41, 44, 47]
+
+Start
+[90, 87, 84, 82, 79, 77, 76, 74]
+
+Start
+[93, 91, 89, 88, 86, 84, 83]
+
+Start
+[28, 31, 34, 36, 37]
+
+Start
+[35, 37, 38, 41, 44, 46]
+
+Start
+[30, 32, 34, 35, 38]
+
+Start
+[75, 78, 79, 80, 82, 83, 86, 88]
+
+Start
+[30, 27, 26, 23, 20, 19, 17]
+
+Start
+[66, 64, 62, 60, 58, 56, 53, 52]
+
+Start
+[80, 82, 85, 87, 89, 92, 95]
+
+Start
+[25, 24, 21, 18, 17, 16, 14]
+
+Start
+[38, 37, 36, 33, 32, 30, 29, 27]
+
+Start
+[63, 61, 58, 57, 55, 54]
+
+Start
+[16, 17, 18, 21, 23, 24, 26]
+
+Start
+[61, 60, 58, 56, 53, 52]
+
+Start
+[25, 28, 31, 32, 33]
+
+Start
+[75, 78, 81, 82, 85, 86]
+
+Start
+[11, 10, 9, 7, 5, 2]
+
+Start
+[31, 33, 36, 39, 41, 43, 44]
+
+Start
+[48, 47, 44, 41, 40, 38]
+
+Start
+[97, 95, 93, 92, 91, 90, 87]
+
+Start
+[68, 71, 73, 74, 77, 79, 80]
+
+Start
+[33, 34, 36, 38, 39, 42]
+
+Start
+[25, 24, 21, 20, 19]
+
+Start
+[63, 60, 57, 56, 53, 50, 48, 47]
+
+Start
+[29, 30, 31, 32, 34]
+
+Start
+[14, 17, 18, 19, 20, 22]
+
+Start
+[74, 72, 69, 66, 63, 60, 57, 54]
+
+Start
+[51, 52, 54, 56, 59, 62]
+
+Start
+[83, 80, 78, 76, 74, 72, 69]
+
+Start
+[37, 39, 42, 43, 45, 47, 48]
+
+Start
+[63, 60, 59, 58, 57, 54]
+
+Start
+[45, 46, 49, 51, 52, 55]
+
+Start
+[51, 53, 56, 57, 58, 60]
+
+Start
+[53, 50, 49, 48, 46, 43, 40, 39]
+
+Start
+[38, 36, 34, 33, 30, 29, 28, 27]
+
+Start
+[81, 78, 75, 74, 73, 70]
+
+Start
+[47, 49, 52, 55, 56, 58]
+
+Start
+[16, 15, 14, 12, 9]
+
+Start
+[27, 26, 24, 22, 20, 17]
+
+Start
+[25, 24, 21, 20, 18]
+
+Start
+[76, 73, 72, 70, 67, 64]
+
+Start
+[55, 52, 51, 50, 48, 47, 45]
+
+Start
+[52, 53, 54, 55, 58, 59]
+
+Start
+[49, 46, 43, 41, 38]
+
+Start
+[77, 74, 71, 68, 66]
+
+Start
+[37, 39, 41, 44, 47]
+
+Start
+[41, 38, 35, 33, 30, 28]
+
+Start
+[3, 4, 5, 6, 7, 8, 10, 12]
+
+Start
+[87, 88, 89, 90, 92]
+
+Start
+[61, 60, 57, 56, 54, 51]
+
+Start
+[61, 64, 66, 68, 70, 71]
+
+Start
+[39, 40, 41, 42, 45]
+
+Start
+[13, 11, 9, 8, 7]
+
+Start
+[90, 89, 88, 86, 85, 83]
+
+Start
+[37, 34, 32, 29, 27, 26, 25, 24]
+
+Start
+[93, 90, 87, 84, 82, 80]
+
+Start
+[85, 88, 89, 92, 93, 94, 97]
+
+Start
+[19, 22, 25, 27, 29, 32, 35]
+
+Start
+[61, 59, 58, 57, 56, 54, 53, 52]
+
+Start
+[5, 7, 10, 11, 12, 13, 16, 17]
+
+Start
+[68, 71, 74, 77, 80, 83, 86, 89]
+
+Start
+[25, 22, 20, 19, 16, 15, 13, 11]
+
+Start
+[79, 80, 83, 85, 86]
+
+Start
+[84, 87, 89, 91, 93, 96]
+
+Start
+[41, 43, 46, 49, 52, 53, 54, 55]
+
+Start
+[7, 9, 11, 14, 15]
+
+Start
+[52, 51, 49, 46, 44, 43, 40, 39]
+
+Start
+[12, 10, 7, 6, 5, 3, 2, 1]
+
+Start
+[53, 56, 57, 58, 59, 61]
+
+Start
+[72, 71, 70, 69, 66, 63]
+
+Start
+[90, 88, 86, 85, 82]
+
+Start
+[65, 67, 68, 69, 70, 71, 74, 77]
+
+Start
+[26, 28, 29, 32, 33, 34]
+
+Start
+[37, 34, 31, 30, 27, 25, 23, 22]
+
+Start
+[16, 14, 11, 10, 9, 6]
+
+Start
+[19, 18, 17, 15, 14, 13, 11]
+
+Start
+[39, 37, 36, 35, 33, 31, 29]
+
+Start
+[11, 13, 14, 15, 18, 20]
+
+Start
+[37, 38, 40, 43, 45, 48, 51]
+
+Start
+[45, 47, 48, 49, 50, 52, 54, 56]
+
+Start
+[48, 50, 51, 52, 53, 55, 56]
+
+Start
+[1, 3, 6, 7, 9]
+
+Start
+[74, 73, 72, 69, 68, 67, 66, 63]
+
+Start
+[37, 34, 32, 30, 29]
+
+Start
+[55, 56, 59, 60, 61]
+
+Start
+[98, 95, 94, 92, 89, 88, 85]
+
+Start
+[3, 6, 9, 10, 11]
+
+Start
+[24, 21, 18, 16, 13]
+
+Start
+[74, 75, 78, 80, 82]
+
+Start
+[39, 38, 36, 34, 31, 28, 27]
+
+Start
+[27, 25, 22, 20, 18]
+
+Start
+[63, 62, 59, 58, 57]
+
+Start
+[32, 29, 26, 23, 21, 20]
+
+Start
+[25, 28, 30, 31, 32, 34, 37]
+
+Start
+[59, 58, 57, 56, 53, 50]
+
+Start
+[43, 40, 39, 36, 35, 32, 30]
+
+Start
+[83, 84, 85, 88, 90, 92]
+
+Start
+[33, 30, 28, 27, 25]
+
+Start
+[90, 89, 87, 84, 82, 79, 77, 76]
+
+Start
+[21, 19, 18, 15, 13, 12, 9]
+
+Start
+[24, 25, 27, 29, 30, 33, 36]
+
+Start
+[84, 85, 86, 87, 88, 89, 90]
+
+Start
+[15, 18, 20, 22, 24, 25, 26, 27]
+
+Start
+[72, 74, 77, 79, 80, 81, 84]
+
+Start
+[78, 80, 83, 84, 86]
+
+Start
+[26, 23, 21, 19, 16, 15, 12]
+
+Start
+[30, 32, 33, 35, 37, 39, 42]
+
+Start
+[88, 87, 84, 82, 80, 77, 75, 72]
+
+Start
+[46, 48, 49, 51, 54, 55]
+
+Start
+[77, 74, 73, 70, 67, 65, 64, 62]
+
+Start
+[42, 40, 39, 36, 34, 33]
+
+Start
+[53, 50, 48, 45, 43]
+
+Start
+[6, 8, 10, 13, 14, 16, 17]
+
+Start
+[97, 94, 91, 88, 86, 84, 81]
+
+Start
+[87, 84, 82, 79, 76]
+
+Start
+[82, 85, 87, 88, 91, 92, 94]
+
+Start
+[84, 83, 81, 79, 78]
+
+Start
+[85, 82, 80, 77, 76, 75, 73]
+
+Start
+[96, 94, 91, 90, 88, 86]
+
+Start
+[53, 54, 55, 57, 60, 61]
+
+Start
+[21, 24, 27, 29, 30, 33, 34, 36]
+
+Start
+[17, 20, 23, 25, 26, 29, 31]
+
+Start
+[85, 86, 89, 92, 94]
+657
